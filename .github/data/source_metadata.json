@@ -38,7 +38,7 @@
             "repo": "enthec/webappanalyzer",
             "ref": "main",
             "commit": "7dba7bf3e8b4f25c6a5b4b2c9f5e7a0e73e6a1bf",
-            "fetched_at_utc": "2026-11-23T14:00:50Z"
+            "fetched_at_utc": "2026-11-30T14:54:13Z"
         },
         "httparchive": {
             "counts": {
@@ -48,8 +48,8 @@
             },
             "repo": "HTTPArchive/wappalyzer",
             "ref": "main",
-            "commit": "35b0847c01c118055c42596d5c6d01f60f15d706",
-            "fetched_at_utc": "2026-11-23T14:00:50Z"
+            "commit": "0c98fa0af63ebeb4d19bfc52d2db847804ce9128",
+            "fetched_at_utc": "2026-11-30T14:54:13Z"
         },
         "merged": {
             "counts": {
@@ -61,7 +61,7 @@
                 "enthec",
                 "httparchive"
             ],
-            "fetched_at_utc": "2026-11-23T14:00:50Z"
+            "fetched_at_utc": "2026-11-30T14:54:13Z"
         }
     },
     "comparison": {
