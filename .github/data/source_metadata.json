@@ -31,29 +31,29 @@
     "sources": {
         "enthec": {
             "counts": {
-                "technologies": 7715,
+                "technologies": 7719,
                 "categories": 109,
                 "technology_files": 27
             },
             "repo": "enthec/webappanalyzer",
             "ref": "main",
-            "commit": "7dba7bf3e8b4f25c6a5b4b2c9f5e7a0e73e6a1bf",
-            "fetched_at_utc": "2026-11-30T14:54:13Z"
+            "commit": "9948b9c03c5af51d77c5db040f0d9302e3288000",
+            "fetched_at_utc": "2026-12-07T14:40:53Z"
         },
         "httparchive": {
             "counts": {
-                "technologies": 4009,
+                "technologies": 4016,
                 "categories": 108,
                 "technology_files": 27
             },
             "repo": "HTTPArchive/wappalyzer",
             "ref": "main",
-            "commit": "0c98fa0af63ebeb4d19bfc52d2db847804ce9128",
-            "fetched_at_utc": "2026-11-30T14:54:13Z"
+            "commit": "48e2133dd6b32c62f2f25bc5af82968c8adb9bc1",
+            "fetched_at_utc": "2026-12-07T14:40:53Z"
         },
         "merged": {
             "counts": {
-                "technologies": 7732,
+                "technologies": 7741,
                 "categories": 109,
                 "technology_files": 27
             },
@@ -61,16 +61,16 @@
                 "enthec",
                 "httparchive"
             ],
-            "fetched_at_utc": "2026-11-30T14:54:13Z"
+            "fetched_at_utc": "2026-12-07T14:40:53Z"
         }
     },
     "comparison": {
         "technologies": {
-            "shared": 3992,
-            "only_enthec": 3723,
-            "only_httparchive": 17,
-            "identical_shared": 2485,
-            "different_shared": 1507
+            "shared": 3994,
+            "only_enthec": 3725,
+            "only_httparchive": 22,
+            "identical_shared": 2478,
+            "different_shared": 1516
         },
         "categories": {
             "shared": 108,
