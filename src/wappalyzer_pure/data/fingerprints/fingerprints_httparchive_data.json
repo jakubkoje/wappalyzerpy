@@ -5607,6 +5607,76 @@
             "website": "https://www.barilliance.com",
             "icon": "Barilliance.png"
         },
+        "Barn2 Document Library": {
+            "cats": [
+                87
+            ],
+            "dom": {
+                "link[href*='/wp-content/plugins/document-library-lite/'], link[href*='/wp-content/plugins/document-library-pro/']": {
+                    "exists": ""
+                }
+            },
+            "scriptSrc": [
+                "/wp-content/plugins/document-library-(?:lite|pro)/"
+            ],
+            "description": "Barn2 Document Library is a WordPress plugin, with free (Lite) and Pro editions, that lists documents in searchable tables, grids or folders.",
+            "website": "https://barn2.com/wordpress-plugins/document-library-pro/",
+            "icon": "Barn2.svg"
+        },
+        "Barn2 Posts Table": {
+            "cats": [
+                87
+            ],
+            "dom": {
+                "link[href*='/wp-content/plugins/posts-data-table/'], link[href*='/wp-content/plugins/posts-table-pro/']": {
+                    "exists": ""
+                }
+            },
+            "scriptSrc": [
+                "/wp-content/plugins/posts-(?:data-table|table-pro)/"
+            ],
+            "description": "Barn2 Posts Table is a WordPress plugin, with free and Pro editions, that lists posts, pages or custom post types in a searchable, sortable table.",
+            "website": "https://barn2.com/wordpress-plugins/posts-table-pro/",
+            "icon": "Barn2.svg"
+        },
+        "Barn2 WooCommerce Product Table": {
+            "cats": [
+                87
+            ],
+            "dom": {
+                "link[href*='/wp-content/plugins/woocommerce-product-table/']": {
+                    "exists": ""
+                }
+            },
+            "scriptSrc": [
+                "/wp-content/plugins/woocommerce-product-table/"
+            ],
+            "implies": [
+                "WooCommerce"
+            ],
+            "description": "Barn2 WooCommerce Product Table is a WordPress plugin that lists products in a searchable, sortable order form table with variations, quantity boxes and add to cart buttons.",
+            "website": "https://barn2.com/wordpress-plugins/woocommerce-product-table/",
+            "icon": "Barn2.svg"
+        },
+        "Barn2 WooCommerce Product Tabs": {
+            "cats": [
+                87
+            ],
+            "dom": {
+                "link[href*='/wp-content/plugins/woocommerce-product-tabs/'], link[href*='/wp-content/plugins/woocommerce-product-tabs-pro/']": {
+                    "exists": ""
+                }
+            },
+            "scriptSrc": [
+                "/wp-content/plugins/woocommerce-product-tabs(?:-pro)?/"
+            ],
+            "implies": [
+                "WooCommerce"
+            ],
+            "description": "Barn2 WooCommerce Product Tabs is a WordPress plugin, with free and Pro editions, that adds custom tabs to product pages, either globally or per product.",
+            "website": "https://barn2.com/wordpress-plugins/woocommerce-product-tabs/",
+            "icon": "Barn2.svg"
+        },
         "Base": {
             "cats": [
                 6
@@ -11552,6 +11622,20 @@
             "website": "https://www.cookiehub.com",
             "icon": "CookieHub.png"
         },
+        "CookieOfficer": {
+            "cats": [
+                67
+            ],
+            "js": {
+                "__coConsent": ""
+            },
+            "scriptSrc": [
+                "cdn\\.cookieofficer\\.com/s/co-"
+            ],
+            "description": "CookieOfficer is a consent management platform with cookie scanning, prior-consent script blocking, a consent log and Google Consent Mode v2 support.",
+            "website": "https://cookieofficer.com",
+            "icon": "CookieOfficer.svg"
+        },
         "CookieYes": {
             "cats": [
                 67
@@ -16356,6 +16440,21 @@
             "website": "https://www.evidon.com",
             "icon": "Evidon.png"
         },
+        "evoSeller": {
+            "cats": [
+                32,
+                53
+            ],
+            "js": {
+                "evoSeller.version": "^([\\d.]+)$\\;version:\\1"
+            },
+            "scriptSrc": [
+                "//(?:api|app)\\.evoseller\\.com/(?:tracker|popups|loja)\\.js"
+            ],
+            "description": "evoSeller is a CRM for e-commerce and service businesses with WhatsApp messaging, marketing automation, campaigns and AI agents.",
+            "website": "https://evoseller.com",
+            "icon": "evoSeller.svg"
+        },
         "eWAY Payments": {
             "cats": [
                 41
@@ -21144,7 +21243,7 @@
             ],
             "meta": {
                 "generator": [
-                    "drupal ([\\d]+) \\(http:\\/\\/drupal\\.org\\) \\+ govcms\\;version:\\1"
+                    "drupal ([\\d]+) \\(http://drupal\\.org\\) \\+ govcms\\;version:\\1"
                 ]
             },
             "implies": [
@@ -29782,19 +29881,23 @@
                 6,
                 1
             ],
+            "dom": {
+                "script[data-maho-script], script[data-maho-nodefer]": {
+                    "exists": ""
+                }
+            },
             "cookies": {
                 "maho_session": ""
             },
+            "js": {
+                "mahoFetch": "",
+                "mahoOnReady": ""
+            },
             "scriptSrc": [
-                "js/maho-autocomplete\\.js",
-                "js/maho-captcha\\.js",
-                "js/maho-dialog\\.js",
-                "js/maho-load-on-intent\\.js",
-                "js/maho-passkey-tools\\.js",
-                "js/maho-tree\\.js"
+                "/js/maho-(?:autocomplete|captcha|dialog|load-on-intent|passkey-tools|social-login|tree)[.-]",
+                "/mahominify/"
             ],
             "implies": [
-                "MySQL",
                 "PHP"
             ],
             "description": "Maho is a modern, open-source ecommerce platform forked from OpenMage, offering enhanced developer experience while maintaining Magento 1 compatibility.",
@@ -33602,6 +33705,20 @@
             "description": "Next is leveraging the expertise, infrastructure and software it has developed for its own online business to provide a third-party ecommerce outsourcing service named Total Platform.",
             "website": "https://www.next.co.uk",
             "icon": "Next Total.svg"
+        },
+        "next-intl": {
+            "cats": [
+                89,
+                59
+            ],
+            "dom": {
+                "script:not([src])": {
+                    "text": "(?:\\\\\"formats\\\\\":[^,]{0,40},\\\\\"locale\\\\\":\\\\\"[\\w-]{2,20}\\\\\",\\\\\"messages\\\\\":|\\\\\"now\\\\\":\\\\\"\\$(?:undefined|D\\d{4}-\\d\\d-\\d\\dT[\\d:.]{8,16}Z)\\\\\",\\\\\"timeZone\\\\\":|\\\\\"locale\\\\\":\\\\\"[\\w$-]{2,20}\\\\\",\\\\\"localeCookie\\\\\":)"
+                }
+            },
+            "description": "next-intl is an internationalization library for Next.js.",
+            "website": "https://next-intl.dev",
+            "icon": "next-intl.svg"
         },
         "Next.js": {
             "cats": [

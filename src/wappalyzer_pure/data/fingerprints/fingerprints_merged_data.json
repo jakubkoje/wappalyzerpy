@@ -2965,8 +2965,8 @@
             },
             "icon": "afterpay.svg",
             "js": {
-                "Afterpay": "",
                 "AfterPay": "",
+                "Afterpay": "",
                 "Afterpay.version": "([\\d\\.]+)\\;version:\\1",
                 "afterpay_product": "",
                 "AfterpayAttractWidget": "",
@@ -8675,8 +8675,8 @@
                 "<link[^>]+href=\"[^>]*awesomplete(?:\\.min)?\\.css"
             ],
             "js": {
-                "Awesomplete": "",
-                "awesomplete": ""
+                "awesomplete": "",
+                "Awesomplete": ""
             },
             "scriptSrc": [
                 "/awesomplete\\.js(?:$|\\?)"
@@ -9436,6 +9436,76 @@
             "description": "Barion is a payment gateway and card acceptance system facilitating secure online transactions for businesses and consumers.",
             "website": "https://www.barion.com",
             "icon": "Barion.svg"
+        },
+        "Barn2 Document Library": {
+            "cats": [
+                87
+            ],
+            "dom": {
+                "link[href*='/wp-content/plugins/document-library-lite/'], link[href*='/wp-content/plugins/document-library-pro/']": {
+                    "exists": ""
+                }
+            },
+            "scriptSrc": [
+                "/wp-content/plugins/document-library-(?:lite|pro)/"
+            ],
+            "description": "Barn2 Document Library is a WordPress plugin, with free (Lite) and Pro editions, that lists documents in searchable tables, grids or folders.",
+            "website": "https://barn2.com/wordpress-plugins/document-library-pro/",
+            "icon": "Barn2.svg"
+        },
+        "Barn2 Posts Table": {
+            "cats": [
+                87
+            ],
+            "dom": {
+                "link[href*='/wp-content/plugins/posts-data-table/'], link[href*='/wp-content/plugins/posts-table-pro/']": {
+                    "exists": ""
+                }
+            },
+            "scriptSrc": [
+                "/wp-content/plugins/posts-(?:data-table|table-pro)/"
+            ],
+            "description": "Barn2 Posts Table is a WordPress plugin, with free and Pro editions, that lists posts, pages or custom post types in a searchable, sortable table.",
+            "website": "https://barn2.com/wordpress-plugins/posts-table-pro/",
+            "icon": "Barn2.svg"
+        },
+        "Barn2 WooCommerce Product Table": {
+            "cats": [
+                87
+            ],
+            "dom": {
+                "link[href*='/wp-content/plugins/woocommerce-product-table/']": {
+                    "exists": ""
+                }
+            },
+            "scriptSrc": [
+                "/wp-content/plugins/woocommerce-product-table/"
+            ],
+            "implies": [
+                "WooCommerce"
+            ],
+            "description": "Barn2 WooCommerce Product Table is a WordPress plugin that lists products in a searchable, sortable order form table with variations, quantity boxes and add to cart buttons.",
+            "website": "https://barn2.com/wordpress-plugins/woocommerce-product-table/",
+            "icon": "Barn2.svg"
+        },
+        "Barn2 WooCommerce Product Tabs": {
+            "cats": [
+                87
+            ],
+            "dom": {
+                "link[href*='/wp-content/plugins/woocommerce-product-tabs/'], link[href*='/wp-content/plugins/woocommerce-product-tabs-pro/']": {
+                    "exists": ""
+                }
+            },
+            "scriptSrc": [
+                "/wp-content/plugins/woocommerce-product-tabs(?:-pro)?/"
+            ],
+            "implies": [
+                "WooCommerce"
+            ],
+            "description": "Barn2 WooCommerce Product Tabs is a WordPress plugin, with free and Pro editions, that adds custom tabs to product pages, either globally or per product.",
+            "website": "https://barn2.com/wordpress-plugins/woocommerce-product-tabs/",
+            "icon": "Barn2.svg"
         },
         "Base": {
             "cats": [
@@ -11519,6 +11589,7 @@
             "description": "Blueshift offers the SmartHub CDP, which helps brands deliver relevant and connected experiences across every customer interaction.",
             "icon": "Blueshift.svg",
             "scriptSrc": [
+                "cdn\\.getblueshift\\.com/",
                 "cdn.getblueshift.com/"
             ],
             "website": "https://blueshift.com"
@@ -13944,8 +14015,8 @@
             "description": "Bugsnag is a cross-platform error monitoring, reporting, and resolution software.",
             "icon": "BugSnag.svg",
             "js": {
-                "bugsnag": "",
                 "Bugsnag": "",
+                "bugsnag": "",
                 "bugsnagClient": ""
             },
             "scriptSrc": [
@@ -15640,6 +15711,19 @@
                 "cdn\\.cartsguru\\.io/"
             ],
             "website": "https://www.carts.guru"
+        },
+        "Cartsome": {
+            "cats": [
+                6
+            ],
+            "meta": {
+                "generator": [
+                    "^cartsome$"
+                ]
+            },
+            "description": "Cartsome is a software-as-a-service ecommerce platform for running online shops.",
+            "website": "https://cartsome.com",
+            "icon": "Cartsome.svg"
         },
         "CartStack": {
             "cats": [
@@ -21385,12 +21469,15 @@
             "cookies": {
                 "co_consent": ""
             },
+            "description": "CookieOfficer is a consent management platform for websites with cookie scanning, automatic script blocking and Google Consent Mode v2 support.",
+            "icon": "CookieOfficer.svg",
+            "js": {
+                "__coConsent": ""
+            },
             "scriptSrc": [
                 "cdn\\.cookieofficer\\.com/s/co-"
             ],
-            "description": "CookieOfficer is a consent management platform for websites with cookie scanning, automatic script blocking and Google Consent Mode v2 support.",
-            "website": "https://cookieofficer.com",
-            "icon": "CookieOfficer.svg"
+            "website": "https://cookieofficer.com"
         },
         "CookieYes": {
             "cats": [
@@ -26528,6 +26615,31 @@
             "icon": "Dropbox.svg",
             "website": "https://www.dropbox.com"
         },
+        "Dropify": {
+            "cats": [
+                6
+            ],
+            "js": {
+                "Dropify.store": ""
+            },
+            "headers": {
+                "x-powered-by": "^dropify$"
+            },
+            "scriptSrc": [
+                "[/.]static-content-dropify\\.com/"
+            ],
+            "meta": {
+                "generator": [
+                    "^dropify$"
+                ]
+            },
+            "implies": [
+                "Next.js"
+            ],
+            "description": "Dropify is a hosted ecommerce platform for cash-on-delivery stores, mainly in North Africa and the Middle East.",
+            "website": "https://dropify.shop",
+            "icon": "Dropify.svg"
+        },
         "DropInBlog": {
             "cats": [
                 11
@@ -30528,15 +30640,15 @@
                 32,
                 53
             ],
+            "description": "evoSeller is a CRM for e-commerce and service businesses with WhatsApp messaging, marketing automation, campaigns and AI agents.",
+            "icon": "evoSeller.svg",
             "js": {
                 "evoSeller.version": "^([\\d.]+)$\\;version:\\1"
             },
             "scriptSrc": [
                 "//(?:api|app)\\.evoseller\\.com/(?:tracker|popups|loja)\\.js"
             ],
-            "description": "evoSeller is a CRM for e-commerce and service businesses with WhatsApp messaging, marketing automation, campaigns and AI agents.",
-            "website": "https://evoseller.com",
-            "icon": "evoSeller.svg"
+            "website": "https://evoseller.com"
         },
         "Evvnt": {
             "cats": [
@@ -31421,6 +31533,30 @@
             "description": "Faire is an online wholesale marketplace embed that enables retailers to browse and purchase products directly from independent brands within their existing platform.",
             "website": "https://www.faire.com",
             "icon": "Faire.svg"
+        },
+        "FalakCart": {
+            "cats": [
+                6
+            ],
+            "dom": {
+                "[data-falak-part]": {
+                    "exists": ""
+                },
+                "falak-maintenance-alert": {
+                    "exists": ""
+                }
+            },
+            "cookies": {
+                "falakcart-session": ""
+            },
+            "meta": {
+                "generator": [
+                    "^falakcart$"
+                ]
+            },
+            "description": "FalakCart is an ecommerce platform for creating and hosting online stores, primarily serving merchants in Saudi Arabia and the Gulf region.",
+            "website": "https://falakcart.com",
+            "icon": "FalakCart.svg"
         },
         "FalguniThemes Nisarg": {
             "cats": [
@@ -38883,6 +39019,7 @@
             "scriptSrc": [
                 "googletagservices\\.com/tag/js/gpt\\.js",
                 "pagead2\\.googlesyndication\\.com/tag/js/gpt\\.js",
+                "securepubads\\.g\\.doubleclick\\.net/tag/js/gpt\\.js",
                 "securepubads\\.g\\.doubleclick.net/tag/js/gpt\\.js"
             ],
             "website": "https://developers.google.com/publisher-tag/guides/get-started"
@@ -39222,7 +39359,8 @@
             ],
             "meta": {
                 "generator": [
-                    "drupal ([\\d]+) \\(http:\\/\\/drupal\\.org\\) \\+ govcms\\;version:\\1"
+                    "drupal ([\\d]+) \\(http:\\/\\/drupal\\.org\\) \\+ govcms\\;version:\\1",
+                    "drupal ([\\d]+) \\(http://drupal\\.org\\) \\+ govcms\\;version:\\1"
                 ]
             },
             "website": "https://www.govcms.gov.au"
@@ -42220,6 +42358,9 @@
             "cats": [
                 6
             ],
+            "cookies": {
+                "horoshop_phpsessid": ""
+            },
             "js": {
                 "Horoshop.Widgets": "",
                 "horoshopReCaptcha": "",
@@ -50456,8 +50597,8 @@
             "description": "langify translate your shop into multiple languages. langify comes with a visual configurator that allows you to add language switchers that integrate seamlessly into your existing design.",
             "icon": "langify.svg",
             "js": {
-                "Langify": "",
                 "langify": "",
+                "Langify": "",
                 "langify.settings.switcher.version": "([\\d\\.]+)\\;version:\\1"
             },
             "website": "https://langify-app.com"
@@ -52430,6 +52571,19 @@
             "icon": "LiteSpeed.svg",
             "website": "https://litespeedtech.com"
         },
+        "Litespeed Cache": {
+            "cats": [
+                23,
+                87
+            ],
+            "description": "LiteSpeed Cache is an all-in-one site acceleration plugin for WordPress.",
+            "headers": {
+                "x-litespeed-cache": "",
+                "x-turbo-charged-by": "litespeed"
+            },
+            "icon": "litespeed-cache.png",
+            "website": "https://wordpress.org/plugins/litespeed-cache/"
+        },
         "LiteSpeed Cache": {
             "cats": [
                 23,
@@ -52451,19 +52605,6 @@
             "description": "LiteSpeed Cache is an all-in-one site acceleration plugin for WordPress.",
             "website": "https://www.litespeedtech.com/products/cache-plugins/wordpress-acceleration",
             "icon": "LiteSpeed.svg"
-        },
-        "Litespeed Cache": {
-            "cats": [
-                23,
-                87
-            ],
-            "description": "LiteSpeed Cache is an all-in-one site acceleration plugin for WordPress.",
-            "headers": {
-                "x-litespeed-cache": "",
-                "x-turbo-charged-by": "litespeed"
-            },
-            "icon": "litespeed-cache.png",
-            "website": "https://wordpress.org/plugins/litespeed-cache/"
         },
         "Lithium": {
             "cats": [
@@ -54481,18 +54622,22 @@
                 "maho_session": ""
             },
             "description": "Maho is a modern, open-source ecommerce platform forked from OpenMage, offering enhanced developer experience while maintaining Magento 1 compatibility.",
+            "dom": {
+                "script[data-maho-script], script[data-maho-nodefer]": {
+                    "exists": ""
+                }
+            },
             "icon": "Maho.svg",
             "implies": [
-                "MySQL",
                 "PHP"
             ],
+            "js": {
+                "mahoFetch": "",
+                "mahoOnReady": ""
+            },
             "scriptSrc": [
-                "js/maho-autocomplete\\.js",
-                "js/maho-captcha\\.js",
-                "js/maho-dialog\\.js",
-                "js/maho-load-on-intent\\.js",
-                "js/maho-passkey-tools\\.js",
-                "js/maho-tree\\.js"
+                "/js/maho-(?:autocomplete|captcha|dialog|load-on-intent|passkey-tools|social-login|tree)[.-]",
+                "/mahominify/"
             ],
             "website": "https://mahocommerce.com"
         },
@@ -55205,8 +55350,8 @@
                 "webtrekkHeatmapObjects": "",
                 "webtrekkLinktrackObjects": "",
                 "webtrekkUnloadObjects": "",
-                "webtrekkV3": "",
                 "WebtrekkV3": "",
+                "webtrekkV3": "",
                 "wt_tt": "",
                 "wt_ttv2": "",
                 "wtSmart": ""
@@ -55518,6 +55663,7 @@
                 "markoVars": ""
             },
             "scripts": [
+                "\\.marko\\b",
                 "\\.marko(\\.js)?"
             ],
             "website": "https://markojs.com"
@@ -59806,17 +59952,6 @@
             "website": "https://www.movylo.com",
             "icon": "Movylo.svg"
         },
-        "Moxie": {
-            "cats": [
-                5,
-                68
-            ],
-            "scriptSrc": [
-                "moxie(?:\\.min)?\\.js(?:\\?ver=([\\d.]+))?\\;version:\\1"
-            ],
-            "description": "Pollyfills for XHR2 and File API",
-            "website": "https://github.com/moxiecode/moxie"
-        },
         "mOxie": {
             "cats": [
                 59
@@ -59826,6 +59961,17 @@
                 "moxie": ""
             },
             "description": "mOxie is a library providing polyfills for XHR2 and File API, ensuring compatibility with older browsers that lack native support.",
+            "website": "https://github.com/moxiecode/moxie"
+        },
+        "Moxie": {
+            "cats": [
+                5,
+                68
+            ],
+            "scriptSrc": [
+                "moxie(?:\\.min)?\\.js(?:\\?ver=([\\d.]+))?\\;version:\\1"
+            ],
+            "description": "Pollyfills for XHR2 and File API",
             "website": "https://github.com/moxiecode/moxie"
         },
         "Moyklass": {
@@ -60210,8 +60356,8 @@
             "description": "My Food Link provides a fully hosted specialist online supermarket ecommerce platform to supermarkets and grocers.",
             "icon": "My Food Link.svg",
             "js": {
-                "Myfoodlink": "",
-                "myfoodlink": ""
+                "myfoodlink": "",
+                "Myfoodlink": ""
             },
             "website": "https://www.myfoodlink.com.au"
         },
@@ -61587,6 +61733,20 @@
                 "\\.nextdirect\\.com/"
             ],
             "website": "https://www.next.co.uk"
+        },
+        "next-intl": {
+            "cats": [
+                89,
+                59
+            ],
+            "dom": {
+                "script:not([src])": {
+                    "text": "(?:\\\\\"formats\\\\\":[^,]{0,40},\\\\\"locale\\\\\":\\\\\"[\\w-]{2,20}\\\\\",\\\\\"messages\\\\\":|\\\\\"now\\\\\":\\\\\"\\$(?:undefined|D\\d{4}-\\d\\d-\\d\\dT[\\d:.]{8,16}Z)\\\\\",\\\\\"timeZone\\\\\":|\\\\\"locale\\\\\":\\\\\"[\\w$-]{2,20}\\\\\",\\\\\"localeCookie\\\\\":)"
+                }
+            },
+            "description": "next-intl is an internationalization library for Next.js.",
+            "website": "https://next-intl.dev",
+            "icon": "next-intl.svg"
         },
         "Next.js": {
             "cats": [
@@ -63256,6 +63416,9 @@
             "cpe": "cpe:2.3:a:odoo:odoo:*:*:*:*:*:*:*:*",
             "description": "Odoo is business management software which includes CRM, ecommerce, billing, accounting, manufacturing, warehouse, project management, and inventory management.",
             "dom": {
+                "link[href*='/web/assets/'][href*='/web.assets_frontend']": {
+                    "exists": ""
+                },
                 "link[href*='/web/css/web.assets_common/'], link[href*='/web/css/website.assets_frontend/']": {
                     "exists": ""
                 }
@@ -63265,9 +63428,9 @@
             ],
             "icon": "Odoo.svg",
             "implies": [
-                "Less",
                 "PostgreSQL",
-                "Python"
+                "Python",
+                "Less"
             ],
             "js": {
                 "odoo.csrf_token": "",
@@ -63279,9 +63442,26 @@
                 ]
             },
             "scriptSrc": [
+                "/web/(?:assets|content)/(?:[\\w-]+/){1,3}web\\.assets_frontend\\;confidence:25",
                 "/web/js/(?:web\\.assets_common/|website\\.assets_frontend/)\\;confidence:25"
             ],
             "website": "https://odoo.com"
+        },
+        "Odoo eCommerce": {
+            "cats": [
+                6
+            ],
+            "dom": {
+                ".o_wsale_my_cart, .oe_website_sale, .o_wsale_products_page": {
+                    "exists": ""
+                }
+            },
+            "implies": [
+                "Odoo"
+            ],
+            "description": "Odoo eCommerce is the online store module of the Odoo business management software.",
+            "website": "https://www.odoo.com/app/ecommerce",
+            "icon": "Odoo.svg"
         },
         "Offerista": {
             "cats": [
@@ -64924,6 +65104,7 @@
                 ]
             },
             "scriptSrc": [
+                "\\.episerver\\.net/",
                 "\\.episerver.net/"
             ],
             "website": "https://www.optimizely.com/products/content/"
@@ -67562,8 +67743,8 @@
                 "__paypal_global__": "",
                 "checkout.enabledpayments.paypal": "^true$",
                 "enablePaypal": "",
-                "paypal": "",
                 "PAYPAL": "",
+                "paypal": "",
                 "paypalClientId": "",
                 "paypalJs": "",
                 "wc_ga_pro.available_gateways.paypal": ""
@@ -68905,8 +69086,8 @@
             ],
             "icon": "phpdebugbar.png",
             "js": {
-                "phpdebugbar": "",
-                "PhpDebugBar": ""
+                "PhpDebugBar": "",
+                "phpdebugbar": ""
             },
             "scriptSrc": [
                 "debugbar.*\\.js"
@@ -73374,6 +73555,11 @@
             ],
             "description": "PublishPress Blocks is a Gutenberg Blocks page builder plugin that adds extra functionality to the WordPress Block Editor.",
             "dom": {
+                "link[href*='/wp-content/plugins/advanced-gutenberg/']": {
+                    "attributes": {
+                        "href": "/wp-content/plugins/advanced-gutenberg/(?:.+\\?ver=([\\d.]+))?\\;version:\\1"
+                    }
+                },
                 "link[href*='/wp-content/plugins/advanced-gutenberg/assets/css/blocks.css?ver=([\\d\\.]+))?\\;version:\\1']": {
                     "exists": ""
                 }
@@ -75913,6 +76099,7 @@
                 }
             },
             "html": [
+                "<[^<>]+data-react",
                 "<[^>]+data-react"
             ],
             "icon": "React.svg",
@@ -76303,8 +76490,8 @@
             },
             "icon": "reCAPTCHA.svg",
             "js": {
-                "recaptcha": "",
-                "Recaptcha": ""
+                "Recaptcha": "",
+                "recaptcha": ""
             },
             "scripts": [
                 "/recaptcha/api\\.js"
@@ -81154,6 +81341,7 @@
             "description": "Schedule Engine is a customer support solution built for contractors.",
             "icon": "Schedule Engine.svg",
             "scriptSrc": [
+                "webchat\\.scheduleengine\\.net",
                 "webchat.scheduleengine.net"
             ],
             "website": "https://www.scheduleengine.com/"
@@ -81289,6 +81477,7 @@
                 "Process.UserData": ""
             },
             "scriptSrc": [
+                "cdn\\.cxc\\.scorpion\\.direct",
                 "cdn.cxc.scorpion.direct"
             ],
             "website": "https://www.scorpion.co/"
@@ -81356,8 +81545,8 @@
             "description": "Scrivito is a decoupled/headless enterprise web CMS.",
             "icon": "Scrivito.svg",
             "js": {
-                "scrivito": "",
-                "Scrivito": ""
+                "Scrivito": "",
+                "scrivito": ""
             },
             "meta": {
                 "generator": [
@@ -81929,8 +82118,8 @@
                 "jQuery"
             ],
             "js": {
-                "selectize": "",
-                "Selectize": ""
+                "Selectize": "",
+                "selectize": ""
             },
             "website": "https://selectize.dev"
         },
@@ -83208,8 +83397,8 @@
             },
             "icon": "SheerID.svg",
             "js": {
-                "SheerID": "",
-                "sheerid": ""
+                "sheerid": "",
+                "SheerID": ""
             },
             "scripts": [
                 "\"sheeridendpoint\":"
@@ -87651,6 +87840,7 @@
                 "cdnjs\\.cloudflare\\.com/ajax/libs/snowplow/(?:.+)/sp.*\\.js",
                 "d1fc8wv8zag5ca\\.cloudfront\\.net/.+/sp\\.js",
                 "sp\\.js\\;confidence:50",
+                "unpkg\\.com/@snowplow/javascript-tracker@(?:.+)/dist/sp.*\\.js",
                 "unpkg.com/@snowplow/javascript-tracker@(?:.+)/dist/sp.*\\.js"
             ],
             "website": "https://snowplowanalytics.com"
@@ -91455,8 +91645,8 @@
             },
             "icon": "Stylitics.svg",
             "js": {
-                "stylitics": "",
-                "Stylitics": ""
+                "Stylitics": "",
+                "stylitics": ""
             },
             "scriptSrc": [
                 "/stylitics/js/stylitics\\.js\\?ver=v([\\d.]+)\\;version:\\1",
@@ -91871,7 +92061,7 @@
             },
             "scripts": [
                 "\\.supabase\\.co/",
-                "cdn\\.jsdelivr.net/npm/@supabase",
+                "cdn\\.jsdelivr\\.net/npm/@supabase",
                 "unpkg\\.com/@supabase"
             ],
             "scriptSrc": [
@@ -96293,8 +96483,8 @@
             "description": "Tiledesk is the full-stack open-source Live Chat with built-in Chatbots, written in Node.js and Angular.",
             "icon": "Tiledesk.svg",
             "js": {
-                "Tiledesk": "",
                 "tiledesk": "",
+                "Tiledesk": "",
                 "tileDeskAsyncInit": "",
                 "tiledeskSettings": ""
             },
@@ -96486,6 +96676,7 @@
                 "Tinybird": ""
             },
             "scriptSrc": [
+                "\\.tinybird\\.co/js/index\\.js",
                 "\\.tinybird.co/js/index\\.js"
             ],
             "website": "https://www.tinybird.co/"
@@ -101018,8 +101209,8 @@
                 "Java"
             ],
             "js": {
-                "vaadin": "",
-                "Vaadin": ""
+                "Vaadin": "",
+                "vaadin": ""
             },
             "scriptSrc": [
                 "vaadinbootstrap\\.js(?:\\?v=([\\d.]+))?\\;version:\\1"
