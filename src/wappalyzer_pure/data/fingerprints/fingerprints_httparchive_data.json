@@ -11145,6 +11145,21 @@
             "website": "https://connectif.ai",
             "icon": "Connectif.svg"
         },
+        "consentmanager": {
+            "cats": [
+                67
+            ],
+            "js": {
+                "cmpmngr.host": "",
+                "cmpmngr_queryfile": ""
+            },
+            "scriptSrc": [
+                "consentmanager\\.net/delivery/"
+            ],
+            "description": "consentmanager is a consent management platform (CMP) for GDPR, CCPA and other privacy regulations.",
+            "website": "https://www.consentmanager.net",
+            "icon": "consentmanager.svg"
+        },
         "Constant Contact": {
             "cats": [
                 32,
@@ -14459,6 +14474,21 @@
                 "dd-cdn\\.multiscreensite\\.com/"
             ],
             "description": "Duda is a user-friendly website builder and CMS platform that enables businesses and individuals to create responsive, mobile-friendly websites without extensive coding knowledge.",
+            "website": "https://www.duda.co",
+            "icon": "Duda.svg"
+        },
+        "Duda Vibe": {
+            "cats": [
+                1,
+                51
+            ],
+            "js": {
+                "dv_runtime": ""
+            },
+            "implies": [
+                "Duda"
+            ],
+            "description": "Duda Vibe is an AI-powered platform that lets users build and host websites and web apps from natural language prompts.",
             "website": "https://www.duda.co",
             "icon": "Duda.svg"
         },
@@ -19329,6 +19359,27 @@
             "description": "GemPages is a powerful Shopify landing page buidler that empowers SMEs, agency, and freelancers to build their brands and sell online.",
             "website": "https://gempages.net",
             "icon": "GemPages.svg"
+        },
+        "General Translation": {
+            "cats": [
+                59,
+                89
+            ],
+            "cookies": {
+                "generaltranslation.enable-i18n": "",
+                "generaltranslation.locale": "",
+                "generaltranslation.locale-routing-enabled": "",
+                "generaltranslation.referrer-locale": ""
+            },
+            "js": {
+                "__generaltranslation": ""
+            },
+            "headers": {
+                "x-generaltranslation-locale": ""
+            },
+            "description": "General Translation is an internationalization platform with open-source i18n libraries for React, Next.js and Vue and an AI translation service.",
+            "website": "https://generaltranslation.com",
+            "icon": "GeneralTranslation.svg"
         },
         "GenerateBlocks": {
             "cats": [
@@ -36666,6 +36717,21 @@
             "description": "Paradox is an AI company that helps companies capture and screen candidates, improve conversions, and answer all candidate questions.",
             "website": "https://www.paradox.ai",
             "icon": "Paradox.svg"
+        },
+        "Paraglide JS": {
+            "cats": [
+                89,
+                59
+            ],
+            "cookies": {
+                "paraglide_locale": ""
+            },
+            "js": {
+                "__paraglide": ""
+            },
+            "description": "Paraglide JS is a compiler-based internationalization library that turns messages into type-safe, tree-shakable functions.",
+            "website": "https://paraglidejs.com",
+            "icon": "ParaglideJS.svg"
         },
         "parcel": {
             "cats": [
