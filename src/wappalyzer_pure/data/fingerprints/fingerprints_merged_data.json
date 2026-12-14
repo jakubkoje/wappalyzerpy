@@ -1984,8 +1984,8 @@
             "description": "Admitad is an affiliate network that acts as an intermediary between advertisers and publishers.",
             "icon": "Admitad.svg",
             "js": {
-                "ADMITAD": "",
-                "admitad": ""
+                "admitad": "",
+                "ADMITAD": ""
             },
             "scriptSrc": [
                 "artfut\\.com/static/(?:tracking|crossdevice)\\.min\\.js",
@@ -6119,8 +6119,8 @@
             "icon": "Appian.svg",
             "js": {
                 "_APPIAN_PROXIES_INITIALIZED": "",
-                "Appian": "",
                 "APPIAN": "",
+                "Appian": "",
                 "webpackJsonpAppian": ""
             },
             "scriptSrc": [
@@ -8675,8 +8675,8 @@
                 "<link[^>]+href=\"[^>]*awesomplete(?:\\.min)?\\.css"
             ],
             "js": {
-                "awesomplete": "",
-                "Awesomplete": ""
+                "Awesomplete": "",
+                "awesomplete": ""
             },
             "scriptSrc": [
                 "/awesomplete\\.js(?:$|\\?)"
@@ -14015,8 +14015,8 @@
             "description": "Bugsnag is a cross-platform error monitoring, reporting, and resolution software.",
             "icon": "BugSnag.svg",
             "js": {
-                "Bugsnag": "",
                 "bugsnag": "",
+                "Bugsnag": "",
                 "bugsnagClient": ""
             },
             "scriptSrc": [
@@ -17427,6 +17427,14 @@
             "website": "https://www.cisco.com",
             "icon": "Cisco.svg"
         },
+        "Cisco Intersight": {
+            "cats": [
+                19
+            ],
+            "description": "Cisco Intersight is a cloud-based infrastructure management platform.",
+            "website": "https://intersight.com",
+            "icon": "Cisco.svg"
+        },
         "Citizen Space": {
             "cats": [
                 1
@@ -20543,6 +20551,21 @@
             "description": "Consent Manager is a provider ensuring GDPR and CCPA compliance for websites.",
             "website": "https://www.consentmanager.net",
             "icon": "ConsentManager.svg"
+        },
+        "consentmanager": {
+            "cats": [
+                67
+            ],
+            "js": {
+                "cmpmngr.host": "",
+                "cmpmngr_queryfile": ""
+            },
+            "scriptSrc": [
+                "consentmanager\\.net/delivery/"
+            ],
+            "description": "consentmanager is a consent management platform (CMP) for GDPR, CCPA and other privacy regulations.",
+            "website": "https://www.consentmanager.net",
+            "icon": "consentmanager.svg"
         },
         "Constant Contact": {
             "cats": [
@@ -24377,6 +24400,14 @@
             "website": "https://www.delivra.com",
             "icon": "Delivra.svg"
         },
+        "Dell Technologies": {
+            "cats": [
+                19
+            ],
+            "description": "Dell Technologies provides a domain verification service for its business customers.",
+            "website": "https://www.dell.com",
+            "icon": "Dell.svg"
+        },
         "Delm": {
             "cats": [
                 100
@@ -26872,6 +26903,21 @@
                 "dd-cdn\\.multiscreensite\\.com/"
             ],
             "website": "https://www.duda.co"
+        },
+        "Duda Vibe": {
+            "cats": [
+                1,
+                51
+            ],
+            "js": {
+                "dv_runtime": ""
+            },
+            "implies": [
+                "Duda"
+            ],
+            "description": "Duda Vibe is an AI-powered platform that lets users build and host websites and web apps from natural language prompts.",
+            "website": "https://www.duda.co",
+            "icon": "Duda.svg"
         },
         "Duel": {
             "cats": [
@@ -31964,17 +32010,6 @@
             ],
             "website": "https://fastpixel.io"
         },
-        "Fastspring": {
-            "cats": [
-                6
-            ],
-            "html": [
-                "<a [^>]*href=\"https?://sites\\.fastspring\\.com",
-                "<form [^>]*action=\"https?://sites\\.fastspring\\.com"
-            ],
-            "icon": "fastspring.png",
-            "website": "https://fastspring.com"
-        },
         "FastSpring": {
             "cats": [
                 6,
@@ -31996,6 +32031,17 @@
             "description": "FastSpring is a digital ecommerce platform that helps software and SaaS companies manage payments, subscriptions, tax compliance, and fraud prevention globally.",
             "website": "https://fastspring.com",
             "icon": "FastSpring.svg"
+        },
+        "Fastspring": {
+            "cats": [
+                6
+            ],
+            "html": [
+                "<a [^>]*href=\"https?://sites\\.fastspring\\.com",
+                "<form [^>]*action=\"https?://sites\\.fastspring\\.com"
+            ],
+            "icon": "fastspring.png",
+            "website": "https://fastspring.com"
         },
         "FastTony": {
             "cats": [
@@ -35023,6 +35069,17 @@
             "icon": "Frames.svg",
             "website": "https://getframes.io"
         },
+        "Framework7": {
+            "cats": [
+                26
+            ],
+            "js": {
+                "Framework7.Component": ""
+            },
+            "description": "Framework7 is a mobile HTML framework designed for creating iOS and Android applications with a native-like user experience.",
+            "website": "https://framework7.io",
+            "icon": "Framework7.svg"
+        },
         "framework7": {
             "cats": [
                 59,
@@ -35040,17 +35097,6 @@
             "description": "Full Featured Mobile HTML Framework For Building iOS & Android Apps.",
             "website": "https://framework7.io/",
             "icon": "framework7.png"
-        },
-        "Framework7": {
-            "cats": [
-                26
-            ],
-            "js": {
-                "Framework7.Component": ""
-            },
-            "description": "Framework7 is a mobile HTML framework designed for creating iOS and Android applications with a native-like user experience.",
-            "website": "https://framework7.io",
-            "icon": "Framework7.svg"
         },
         "France Express": {
             "cats": [
@@ -36555,6 +36601,27 @@
                 "/files/gempagev\\d+\\.js"
             ],
             "website": "https://gempages.net"
+        },
+        "General Translation": {
+            "cats": [
+                59,
+                89
+            ],
+            "cookies": {
+                "generaltranslation.enable-i18n": "",
+                "generaltranslation.locale": "",
+                "generaltranslation.locale-routing-enabled": "",
+                "generaltranslation.referrer-locale": ""
+            },
+            "description": "General Translation is an internationalization platform with open-source i18n libraries for React, Next.js and Vue and an AI translation service.",
+            "headers": {
+                "x-generaltranslation-locale": ""
+            },
+            "icon": "GeneralTranslation.svg",
+            "js": {
+                "__generaltranslation": ""
+            },
+            "website": "https://generaltranslation.com"
         },
         "GenerateBlocks": {
             "cats": [
@@ -44125,22 +44192,6 @@
             "icon": "ImageEngine.svg",
             "website": "https://imageengine.io"
         },
-        "Imagekit": {
-            "cats": [
-                7
-            ],
-            "dom": {
-                "link[href*='ik.imagekit.io/']": {
-                    "exists": ""
-                }
-            },
-            "headers": {
-                "x-server": "imagekit\\.io"
-            },
-            "description": "ImageKit is an image optimisation and transformation server for web and mobile app developers.",
-            "website": "https://imagekit.io/",
-            "icon": "ImageKit.svg"
-        },
         "ImageKit": {
             "cats": [
                 31,
@@ -44155,6 +44206,22 @@
                 "x-server": "imagekit\\.io"
             },
             "description": "ImageKit is a real-time image and video transformation, optimization, and delivery service with built-in digital asset management, powered by a global CDN.",
+            "website": "https://imagekit.io/",
+            "icon": "ImageKit.svg"
+        },
+        "Imagekit": {
+            "cats": [
+                7
+            ],
+            "dom": {
+                "link[href*='ik.imagekit.io/']": {
+                    "exists": ""
+                }
+            },
+            "headers": {
+                "x-server": "imagekit\\.io"
+            },
+            "description": "ImageKit is an image optimisation and transformation server for web and mobile app developers.",
             "website": "https://imagekit.io/",
             "icon": "ImageKit.svg"
         },
@@ -48792,6 +48859,30 @@
             "icon": "KeyCDN.svg",
             "website": "https://www.keycdn.com"
         },
+        "Keycloak": {
+            "cats": [
+                69
+            ],
+            "dom": {
+                "form#kc-form-login": {
+                    "exists": ""
+                },
+                "link[href*='/common/keycloak/']": {
+                    "exists": ""
+                }
+            },
+            "cookies": {
+                "kc_auth_session_hash": "",
+                "kc_restart": ""
+            },
+            "scriptSrc": [
+                "/resources/[a-z0-9]+/(?:account|admin|login)/keycloak(?:\\.v\\d)?/"
+            ],
+            "description": "Keycloak is an open-source identity and access management server that provides single sign-on over OpenID Connect and SAML.",
+            "website": "https://www.keycloak.org",
+            "cpe": "cpe:2.3:a:redhat:keycloak:*:*:*:*:*:*:*:*",
+            "icon": "Keycloak.svg"
+        },
         "Keymailer": {
             "cats": [
                 32
@@ -50597,8 +50688,8 @@
             "description": "langify translate your shop into multiple languages. langify comes with a visual configurator that allows you to add language switchers that integrate seamlessly into your existing design.",
             "icon": "langify.svg",
             "js": {
-                "langify": "",
                 "Langify": "",
+                "langify": "",
                 "langify.settings.switcher.version": "([\\d\\.]+)\\;version:\\1"
             },
             "website": "https://langify-app.com"
@@ -50664,8 +50755,8 @@
                 "Laravel"
             ],
             "js": {
-                "Echo.connector": "",
-                "echo.connector": ""
+                "echo.connector": "",
+                "Echo.connector": ""
             },
             "website": "https://laravel.com/docs/broadcasting#client-side-installation"
         },
@@ -50759,8 +50850,8 @@
             "description": "Launchrock is an online tool designed to help capture email addresses and create online product launching events.",
             "icon": "Launchrock.svg",
             "js": {
-                "lrignition": "\\;confidence:25",
                 "lrIgnition": "\\;confidence:25",
+                "lrignition": "\\;confidence:25",
                 "lrLoadedJs": "\\;confidence:25",
                 "lrSiteRenderingData.apiEndpoint": "",
                 "lrSiteSettingAsBoolean": "\\;confidence:25"
@@ -51487,6 +51578,24 @@
                 "\\.legalmonster\\.com/"
             ],
             "website": "https://www.legalmonster.com"
+        },
+        "Lemmy": {
+            "cats": [
+                2
+            ],
+            "dom": {
+                "a.nav-link[href='https://join-lemmy.org/donate']": {
+                    "exists": ""
+                }
+            },
+            "js": {
+                "isoData.lemmy_external_host": "",
+                "isoData.site_res.version": "^([\\d.]+)\\;version:\\1"
+            },
+            "description": "Lemmy is a free, open-source link aggregator and discussion platform that federates with other servers over ActivityPub.",
+            "website": "https://join-lemmy.org",
+            "cpe": "cpe:2.3:a:join-lemmy:lemmy:*:*:*:*:*:*:*:*",
+            "icon": "Lemmy.svg"
         },
         "Lemon Squeezy": {
             "cats": [
@@ -57076,6 +57185,27 @@
             "website": "https://about.meta.com",
             "icon": "Meta.svg"
         },
+        "Metabase": {
+            "cats": [
+                10
+            ],
+            "dom": {
+                "script#_metabaseBootstrap": {
+                    "exists": ""
+                }
+            },
+            "cookies": {
+                "metabase.device": ""
+            },
+            "js": {
+                "MetabaseBootstrap": "",
+                "MetabaseBootstrap.version.tag": "^v([\\d.]+)$\\;version:\\1"
+            },
+            "description": "Metabase is an open-source business intelligence tool for querying databases and building dashboards.",
+            "website": "https://www.metabase.com",
+            "cpe": "cpe:2.3:a:metabase:metabase:*:*:*:*:*:*:*:*",
+            "icon": "Metabase.svg"
+        },
         "MetaMap": {
             "cats": [
                 69
@@ -57173,8 +57303,8 @@
                 "jQuery"
             ],
             "js": {
-                "MetisMenu": "",
-                "metisMenu": ""
+                "metisMenu": "",
+                "MetisMenu": ""
             },
             "scriptSrc": [
                 "(?:/|\\.)metismenu(?:js)?(?:\\.min)?\\.js(?:\\?([\\d\\.]+))?\\;version:\\1"
@@ -60356,8 +60486,8 @@
             "description": "My Food Link provides a fully hosted specialist online supermarket ecommerce platform to supermarkets and grocers.",
             "icon": "My Food Link.svg",
             "js": {
-                "myfoodlink": "",
-                "Myfoodlink": ""
+                "Myfoodlink": "",
+                "myfoodlink": ""
             },
             "website": "https://www.myfoodlink.com.au"
         },
@@ -63452,7 +63582,7 @@
                 6
             ],
             "dom": {
-                ".o_wsale_my_cart, .oe_website_sale, .o_wsale_products_page": {
+                "a[href*='/shop/cart'] .my_cart_quantity": {
                     "exists": ""
                 }
             },
@@ -66987,14 +67117,18 @@
         },
         "Paraglide JS": {
             "cats": [
-                59
+                59,
+                89
             ],
+            "cookies": {
+                "paraglide_locale": ""
+            },
+            "description": "Paraglide JS is a compiler-based i18n library that emits tree-shakable message functions for optimized localization workflows.",
+            "icon": "ParaglideJS.svg",
             "js": {
                 "__paraglide": ""
             },
-            "description": "Paraglide JS is a compiler-based i18n library that emits tree-shakable message functions for optimized localization workflows.",
-            "website": "https://inlang.com/m/gerre34r/library-inlang-paraglideJs",
-            "icon": "ParaglideJS.svg"
+            "website": "https://inlang.com/m/gerre34r/library-inlang-paraglideJs"
         },
         "parallax.js": {
             "cats": [
@@ -69086,8 +69220,8 @@
             ],
             "icon": "phpdebugbar.png",
             "js": {
-                "PhpDebugBar": "",
-                "phpdebugbar": ""
+                "phpdebugbar": "",
+                "PhpDebugBar": ""
             },
             "scriptSrc": [
                 "debugbar.*\\.js"
@@ -72575,6 +72709,23 @@
             "description": "Privasee is a self-compliance tool designed to simplify GDPR for SMEs, enabling them to understand their data and mitigate risks effectively.",
             "website": "https://www.privasee.io",
             "icon": "Privasee.svg"
+        },
+        "PrivateBin": {
+            "cats": [
+                19
+            ],
+            "dom": {
+                "a[href*='github.com/PrivateBin/PrivateBin']": {
+                    "exists": ""
+                }
+            },
+            "scriptSrc": [
+                "js/privatebin\\.js\\?([\\d.]+)\\;version:\\1"
+            ],
+            "description": "PrivateBin is a free, open-source pastebin in which the server has zero knowledge of the pasted data, which is encrypted and decrypted in the browser.",
+            "website": "https://privatebin.info",
+            "cpe": "cpe:2.3:a:privatebin:privatebin:*:*:*:*:*:*:*:*",
+            "icon": "PrivateBin.svg"
         },
         "Prive": {
             "cats": [
@@ -81762,6 +81913,22 @@
             "website": "https://searchtap.io",
             "icon": "Searchtap.svg"
         },
+        "SearXNG": {
+            "cats": [
+                29
+            ],
+            "scriptSrc": [
+                "/static/themes/[\\w-]+/sxng-core\\.min\\.js"
+            ],
+            "meta": {
+                "generator": [
+                    "^searxng/([\\d.]+)\\;version:\\1"
+                ]
+            },
+            "description": "SearXNG is a free, open-source metasearch engine that aggregates results from other search services without tracking its users.",
+            "website": "https://docs.searxng.org",
+            "icon": "SearXNG.svg"
+        },
         "Seated": {
             "cats": [
                 104
@@ -82118,8 +82285,8 @@
                 "jQuery"
             ],
             "js": {
-                "Selectize": "",
-                "selectize": ""
+                "selectize": "",
+                "Selectize": ""
             },
             "website": "https://selectize.dev"
         },
@@ -84236,8 +84403,8 @@
             "description": "Shoplazza is a SaaS ecommerce platform.",
             "icon": "Shoplazza.svg",
             "js": {
-                "SHOPLAZZA": "",
-                "Shoplazza": ""
+                "Shoplazza": "",
+                "SHOPLAZZA": ""
             },
             "website": "https://www.shoplazza.com"
         },
@@ -91645,8 +91812,8 @@
             },
             "icon": "Stylitics.svg",
             "js": {
-                "Stylitics": "",
-                "stylitics": ""
+                "stylitics": "",
+                "Stylitics": ""
             },
             "scriptSrc": [
                 "/stylitics/js/stylitics\\.js\\?ver=v([\\d.]+)\\;version:\\1",
@@ -96483,8 +96650,8 @@
             "description": "Tiledesk is the full-stack open-source Live Chat with built-in Chatbots, written in Node.js and Angular.",
             "icon": "Tiledesk.svg",
             "js": {
-                "tiledesk": "",
                 "Tiledesk": "",
+                "tiledesk": "",
                 "tileDeskAsyncInit": "",
                 "tiledeskSettings": ""
             },
@@ -97440,8 +97607,8 @@
             "description": "TrackJS is an error monitoring agent for production web sites and applications.",
             "icon": "TrackJs.svg",
             "js": {
-                "TrackJs": "",
-                "trackJs": ""
+                "trackJs": "",
+                "TrackJs": ""
             },
             "scriptSrc": [
                 "cdn\\.trackjs\\.com"
@@ -101209,8 +101376,8 @@
                 "Java"
             ],
             "js": {
-                "Vaadin": "",
-                "vaadin": ""
+                "vaadin": "",
+                "Vaadin": ""
             },
             "scriptSrc": [
                 "vaadinbootstrap\\.js(?:\\?v=([\\d.]+))?\\;version:\\1"
@@ -102517,8 +102684,8 @@
             },
             "icon": "VideoJS.svg",
             "js": {
-                "VideoJS": "",
                 "videojs": "",
+                "VideoJS": "",
                 "videojs.VERSION": "^(.+)$\\;version:\\1"
             },
             "scriptSrc": [
@@ -105619,17 +105786,6 @@
             },
             "website": "https://www.websitebuilder.com"
         },
-        "Websocket": {
-            "cats": [
-                19
-            ],
-            "html": [
-                "<(?:link|a)[^>]+href=[\"']wss?://",
-                "<link[^>]+rel=[\"']web-socket[\"']"
-            ],
-            "icon": "websocket.png",
-            "website": "https://en.wikipedia.org/wiki/WebSocket"
-        },
         "WebSocket": {
             "cats": [
                 19
@@ -105654,6 +105810,17 @@
             "description": "WebSocket is a communication protocol that provides full-duplex communication channels over a single, long-lived connection, enabling interactive communication between web browsers and servers.",
             "website": "https://en.wikipedia.org/wiki/WebSocket",
             "icon": "WebSocket.svg"
+        },
+        "Websocket": {
+            "cats": [
+                19
+            ],
+            "html": [
+                "<(?:link|a)[^>]+href=[\"']wss?://",
+                "<link[^>]+rel=[\"']web-socket[\"']"
+            ],
+            "icon": "websocket.png",
+            "website": "https://en.wikipedia.org/wiki/WebSocket"
         },
         "WebSphere": {
             "cats": [
@@ -107370,13 +107537,10 @@
                 "div[class*='wp-block-group'] > div[class*='wp-block-']": {
                     "exists": ""
                 },
-                "link[href*='.wp.com']": {
+                "link[rel~=stylesheet][href*='/wp-content/'] ~ link[rel~=stylesheet][href*='/wp-includes/']": {
                     "exists": ""
                 },
-                "link[rel=stylesheet][href*='/wp-content/']": {
-                    "exists": ""
-                },
-                "link[rel=stylesheet][href*='/wp-includes/']": {
+                "link[rel~=stylesheet][href*='/wp-includes/'] ~ link[rel~=stylesheet][href*='/wp-content/']": {
                     "exists": ""
                 }
             },
@@ -107385,10 +107549,9 @@
                 "x-pingback": "/xmlrpc\\.php$"
             },
             "html": [
-                "<link rel=[\"']stylesheet[\"'] [^>]+/wp-(?:content|includes)/",
-                "<link[^>]+s\\d+\\.wp\\.com",
                 "<link [^>]+/wp-(?:content|includes)/[^>]+ rel=[\"']stylesheet[\"']",
-                "<link [^>]+rel=[\"']stylesheet[\"'] [^>]+/wp-(?:content|includes)/"
+                "<link [^>]+rel=[\"']stylesheet[\"'] [^>]+/wp-(?:content|includes)/",
+                "<link[^>]+s\\d+\\.wp\\.com"
             ],
             "icon": "WordPress.svg",
             "implies": [
@@ -107408,9 +107571,10 @@
                 "shareaholic:wp_version": []
             },
             "scriptSrc": [
+                "^(?:[^?#]*/)?wp-embed\\.min\\.js(?:[?#]|$)",
+                "^(?:https?:)?//wp-static\\.assets\\.sh(?::[0-9]+)?/",
                 "/wp-(?:content|includes)/",
-                "wp-embed\\.min\\.js",
-                "wp-static\\.assets\\.sh/"
+                "wp-embed\\.min\\.js"
             ],
             "website": "https://wordpress.org"
         },
@@ -108208,6 +108372,14 @@
                 "wpspagevisit": ""
             },
             "website": "https://wordpress.org/plugins/wps-visitor-counter/"
+        },
+        "Wrike": {
+            "cats": [
+                19
+            ],
+            "description": "Wrike is a cloud-based project management and collaboration platform.",
+            "website": "https://www.wrike.com",
+            "icon": "Wrike.png"
         },
         "WSHOP": {
             "cats": [
@@ -111354,8 +111526,8 @@
             "description": "Zonos is a cross-border ecommerce software and app solution for companies with international business.",
             "icon": "Zonos.svg",
             "js": {
-                "Zonos": "",
                 "zonos": "",
+                "Zonos": "",
                 "zonosCheckout": ""
             },
             "scriptSrc": [

@@ -17276,6 +17276,14 @@
             "website": "https://www.cisco.com",
             "icon": "Cisco.svg"
         },
+        "Cisco Intersight": {
+            "cats": [
+                19
+            ],
+            "description": "Cisco Intersight is a cloud-based infrastructure management platform.",
+            "website": "https://intersight.com",
+            "icon": "Cisco.svg"
+        },
         "Citizen Space": {
             "cats": [
                 1
@@ -24181,6 +24189,14 @@
             "description": "Delivra is a premium email marketing tracking software.",
             "website": "https://www.delivra.com",
             "icon": "Delivra.svg"
+        },
+        "Dell Technologies": {
+            "cats": [
+                19
+            ],
+            "description": "Dell Technologies provides a domain verification service for its business customers.",
+            "website": "https://www.dell.com",
+            "icon": "Dell.svg"
         },
         "Delm": {
             "cats": [
@@ -36316,6 +36332,27 @@
             "website": "https://gempages.net",
             "icon": "GemPages.svg"
         },
+        "General Translation": {
+            "cats": [
+                59,
+                89
+            ],
+            "cookies": {
+                "generaltranslation.enable-i18n": "",
+                "generaltranslation.locale": "",
+                "generaltranslation.locale-routing-enabled": "",
+                "generaltranslation.referrer-locale": ""
+            },
+            "js": {
+                "__generaltranslation": ""
+            },
+            "headers": {
+                "x-generaltranslation-locale": ""
+            },
+            "description": "General Translation is an internationalization platform with open-source i18n libraries for React, Next.js and Vue and an AI translation service.",
+            "website": "https://generaltranslation.com",
+            "icon": "GeneralTranslation.svg"
+        },
         "GenerateBlocks": {
             "cats": [
                 87,
@@ -48439,6 +48476,30 @@
             "website": "https://www.keycdn.com",
             "icon": "KeyCDN.svg"
         },
+        "Keycloak": {
+            "cats": [
+                69
+            ],
+            "dom": {
+                "form#kc-form-login": {
+                    "exists": ""
+                },
+                "link[href*='/common/keycloak/']": {
+                    "exists": ""
+                }
+            },
+            "cookies": {
+                "kc_auth_session_hash": "",
+                "kc_restart": ""
+            },
+            "scriptSrc": [
+                "/resources/[a-z0-9]+/(?:account|admin|login)/keycloak(?:\\.v\\d)?/"
+            ],
+            "description": "Keycloak is an open-source identity and access management server that provides single sign-on over OpenID Connect and SAML.",
+            "website": "https://www.keycloak.org",
+            "cpe": "cpe:2.3:a:redhat:keycloak:*:*:*:*:*:*:*:*",
+            "icon": "Keycloak.svg"
+        },
         "Keymailer": {
             "cats": [
                 32
@@ -51093,6 +51154,24 @@
             "description": "Legal Monster is a consent and privacy management solution, which helps businesses maintain compliance with ePrivacy, marketing requirements and General Data Protection Regulation (GDPR).",
             "website": "https://www.legalmonster.com",
             "icon": "Legal Monster.svg"
+        },
+        "Lemmy": {
+            "cats": [
+                2
+            ],
+            "dom": {
+                "a.nav-link[href='https://join-lemmy.org/donate']": {
+                    "exists": ""
+                }
+            },
+            "js": {
+                "isoData.lemmy_external_host": "",
+                "isoData.site_res.version": "^([\\d.]+)\\;version:\\1"
+            },
+            "description": "Lemmy is a free, open-source link aggregator and discussion platform that federates with other servers over ActivityPub.",
+            "website": "https://join-lemmy.org",
+            "cpe": "cpe:2.3:a:join-lemmy:lemmy:*:*:*:*:*:*:*:*",
+            "icon": "Lemmy.svg"
         },
         "Lemon Squeezy": {
             "cats": [
@@ -56645,6 +56724,27 @@
             "description": "Meta domain verification, used by Meta Business to prove ownership of a domain for Facebook and Instagram business assets.",
             "website": "https://about.meta.com",
             "icon": "Meta.svg"
+        },
+        "Metabase": {
+            "cats": [
+                10
+            ],
+            "dom": {
+                "script#_metabaseBootstrap": {
+                    "exists": ""
+                }
+            },
+            "cookies": {
+                "metabase.device": ""
+            },
+            "js": {
+                "MetabaseBootstrap": "",
+                "MetabaseBootstrap.version.tag": "^v([\\d.]+)$\\;version:\\1"
+            },
+            "description": "Metabase is an open-source business intelligence tool for querying databases and building dashboards.",
+            "website": "https://www.metabase.com",
+            "cpe": "cpe:2.3:a:metabase:metabase:*:*:*:*:*:*:*:*",
+            "icon": "Metabase.svg"
         },
         "MetaMap": {
             "cats": [
@@ -62993,7 +63093,7 @@
                 6
             ],
             "dom": {
-                ".o_wsale_my_cart, .oe_website_sale, .o_wsale_products_page": {
+                "a[href*='/shop/cart'] .my_cart_quantity": {
                     "exists": ""
                 }
             },
@@ -72060,6 +72160,23 @@
             "description": "Privasee is a self-compliance tool designed to simplify GDPR for SMEs, enabling them to understand their data and mitigate risks effectively.",
             "website": "https://www.privasee.io",
             "icon": "Privasee.svg"
+        },
+        "PrivateBin": {
+            "cats": [
+                19
+            ],
+            "dom": {
+                "a[href*='github.com/PrivateBin/PrivateBin']": {
+                    "exists": ""
+                }
+            },
+            "scriptSrc": [
+                "js/privatebin\\.js\\?([\\d.]+)\\;version:\\1"
+            ],
+            "description": "PrivateBin is a free, open-source pastebin in which the server has zero knowledge of the pasted data, which is encrypted and decrypted in the browser.",
+            "website": "https://privatebin.info",
+            "cpe": "cpe:2.3:a:privatebin:privatebin:*:*:*:*:*:*:*:*",
+            "icon": "PrivateBin.svg"
         },
         "Prive": {
             "cats": [
@@ -81214,6 +81331,22 @@
             "description": "Searchtap is a hosted search-as-a-service platform that enables websites to integrate fast and scalable search functionality.",
             "website": "https://searchtap.io",
             "icon": "Searchtap.svg"
+        },
+        "SearXNG": {
+            "cats": [
+                29
+            ],
+            "scriptSrc": [
+                "/static/themes/[\\w-]+/sxng-core\\.min\\.js"
+            ],
+            "meta": {
+                "generator": [
+                    "^searxng/([\\d.]+)\\;version:\\1"
+                ]
+            },
+            "description": "SearXNG is a free, open-source metasearch engine that aggregates results from other search services without tracking its users.",
+            "website": "https://docs.searxng.org",
+            "icon": "SearXNG.svg"
         },
         "Seated": {
             "cats": [
@@ -106647,13 +106780,10 @@
                 "div[class*='wp-block-group'] > div[class*='wp-block-']": {
                     "exists": ""
                 },
-                "link[href*='.wp.com']": {
+                "link[rel~=stylesheet][href*='/wp-content/'] ~ link[rel~=stylesheet][href*='/wp-includes/']": {
                     "exists": ""
                 },
-                "link[rel=stylesheet][href*='/wp-content/']": {
-                    "exists": ""
-                },
-                "link[rel=stylesheet][href*='/wp-includes/']": {
+                "link[rel~=stylesheet][href*='/wp-includes/'] ~ link[rel~=stylesheet][href*='/wp-content/']": {
                     "exists": ""
                 }
             },
@@ -106667,14 +106797,9 @@
                 "link": "rel=\"https://api\\.w\\.org/\"",
                 "x-pingback": "/xmlrpc\\.php$"
             },
-            "html": [
-                "<link rel=[\"']stylesheet[\"'] [^>]+/wp-(?:content|includes)/",
-                "<link[^>]+s\\d+\\.wp\\.com"
-            ],
             "scriptSrc": [
-                "/wp-(?:content|includes)/",
-                "wp-embed\\.min\\.js",
-                "wp-static\\.assets\\.sh/"
+                "^(?:[^?#]*/)?wp-embed\\.min\\.js(?:[?#]|$)",
+                "^(?:https?:)?//wp-static\\.assets\\.sh(?::[0-9]+)?/"
             ],
             "meta": {
                 "generator": [
@@ -107484,6 +107609,14 @@
             "description": "WPS Visitor Counter is a plugin for WordPress that counts the number of visitors to a website.",
             "website": "https://wordpress.org/plugins/wps-visitor-counter/",
             "icon": "WPS Visitor Counter.png"
+        },
+        "Wrike": {
+            "cats": [
+                19
+            ],
+            "description": "Wrike is a cloud-based project management and collaboration platform.",
+            "website": "https://www.wrike.com",
+            "icon": "Wrike.png"
         },
         "WSHOP": {
             "cats": [
