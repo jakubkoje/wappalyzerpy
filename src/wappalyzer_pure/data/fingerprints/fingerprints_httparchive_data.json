@@ -1271,10 +1271,23 @@
             "cats": [
                 86
             ],
+            "dom": {
+                "iframe[src*='.demdex.net/dest']": {
+                    "exists": ""
+                }
+            },
             "cookies": {
                 "aam_uuid": "",
                 "demdex": ""
             },
+            "js": {
+                "DIL.create": "",
+                "DIL.dexGetQSVars": "",
+                "DIL.version": "^([\\d.]+)$\\;version:\\1"
+            },
+            "scriptSrc": [
+                "adobe-marketing-cloud/dil@([\\d.]+)/[^/]+/dil(?:\\.min)?\\.js\\;version:\\1"
+            ],
             "description": "Adobe Audience Manager is a versatile audience data management platform.",
             "website": "https://business.adobe.com/products/audience-manager/adobe-audience-manager.html",
             "icon": "Adobe.svg"
@@ -1401,8 +1414,27 @@
             "js": {
                 "_satellite.buildInfo": ""
             },
+            "scriptSrc": [
+                "assets\\.adobedtm\\.com/.+/launch-"
+            ],
             "description": "Adobe Experience Cloud Launch is an extendable tag management solution for Adobe Experience Cloud, Adobe Experience Platform, and other applications.",
             "website": "https://docs.adobelaunch.com/getting-started",
+            "icon": "Adobe Experience Platform.svg"
+        },
+        "Adobe Experience Platform Web SDK": {
+            "cats": [
+                10,
+                97
+            ],
+            "js": {
+                "__alloyNS": ""
+            },
+            "scriptSrc": [
+                "cdn1\\.adoberesources\\.net/alloy/",
+                "cdn1\\.adoberesources\\.net/alloy/(\\d+\\.\\d+(?:\\.\\d+)?)/\\;version:\\1"
+            ],
+            "description": "Adobe Experience Platform Web SDK (Alloy) is a JavaScript library that sends web analytics, personalisation, and audience data to the Adobe Experience Platform Edge Network.",
+            "website": "https://experienceleague.adobe.com/en/docs/experience-platform/web-sdk/home",
             "icon": "Adobe Experience Platform.svg"
         },
         "Adobe Flash": {
@@ -1700,6 +1732,10 @@
             "js": {
                 "adyen.encrypt.version": "^(.+)$\\;version:\\1"
             },
+            "scriptSrc": [
+                "checkoutshopper-[a-z0-9-]+\\.(?:cdn\\.)?adyen\\.com/checkoutshopper/",
+                "checkoutshopper-[a-z0-9-]+\\.(?:cdn\\.)?adyen\\.com/checkoutshopper/sdk/([\\d.]+)/adyen\\.js\\;version:\\1"
+            ],
             "description": "Adyen allows businesses to accept ecommerce, mobile, and point-of-sale payments.",
             "website": "https://www.adyen.com",
             "icon": "Adyen.svg"
@@ -2674,9 +2710,15 @@
             "js": {
                 "AwsRum": "",
                 "AwsRumClient": "",
-                "AwsRumClient.v": "([\\d\\.]+)\\;version:\\1",
+                "AwsRumClient.v": "",
                 "AwsRumConfig": ""
             },
+            "scriptSrc": [
+                "client\\.rum\\.[a-z0-9-]+\\.amazonaws\\.com/(\\d+(?:\\.\\d+)*)(?:\\.x)?/cwr\\.js\\;version:\\1"
+            ],
+            "implies": [
+                "Amazon Web Services"
+            ],
             "description": "Amazon CloudWatch RUM is a real-user monitoring capability that helps you identify and debug issues in the client-side on web applications and enhance end user's digital experience.",
             "website": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-RUM.html",
             "icon": "Amazon CloudWatch.svg"
@@ -2823,17 +2865,6 @@
             "description": "Amazon Web Services (AWS) is a comprehensive cloud services platform offering compute power, database storage, content delivery and other functionality.",
             "website": "https://aws.amazon.com/",
             "icon": "Amazon Web Services.svg"
-        },
-        "Amazon Webstore": {
-            "cats": [
-                6
-            ],
-            "js": {
-                "amzn": ""
-            },
-            "description": "Amazon Webstore is an all-in-one hosted ecommerce website solution.",
-            "website": "https://aws.amazon.com/marketplace/pp/Amazon-Web-Services-Amazon-Webstore/B007NLVI2S",
-            "icon": "Amazon Webstore.svg"
         },
         "Ambassador": {
             "cats": [
@@ -3147,10 +3178,16 @@
                 12
             ],
             "dom": {
+                "[ng-server-context]": {
+                    "exists": ""
+                },
                 "[ng-version]": {
                     "attributes": {
                         "ng-version": "^([\\d\\.]+)\\;version:\\1"
                     }
+                },
+                "script#ng-state": {
+                    "exists": ""
                 }
             },
             "js": {
@@ -3169,16 +3206,18 @@
             "cats": [
                 66
             ],
+            "dom": {
+                "[class*='mat-mdc-']": {
+                    "exists": ""
+                }
+            },
             "js": {
                 "ngMaterial": ""
             },
             "scriptSrc": [
                 "/([\\d.rc-]+)?/angular-material(?:\\.min)?\\.js\\;version:\\1"
             ],
-            "implies": [
-                "AngularJS"
-            ],
-            "description": "Angular Material is a UI component library for Angular JS developers. Angular Material components assist in constructing attractive, consistent, and functional web pages and web applications.",
+            "description": "Angular Material is a UI component library for Angular and AngularJS applications implementing Material Design.",
             "website": "https://material.angularjs.org",
             "icon": "AngularJS.svg"
         },
@@ -4361,6 +4400,9 @@
                         "class": "astro-[\\d\\w]{8,}"
                     }
                 },
+                "astro-island": {
+                    "exists": ""
+                },
                 "astro-root": {
                     "attributes": {
                         "uid": ""
@@ -4375,6 +4417,9 @@
             "js": {
                 "Astro": ""
             },
+            "scriptSrc": [
+                "/_astro/[^/]+\\.js"
+            ],
             "meta": {
                 "generator": [
                     "^astro\\sv([\\d\\.]+)$\\;version:\\1"
@@ -5178,9 +5223,10 @@
                 16
             ],
             "headers": {
-                "x-amzn-waf-action": "^captcha$"
+                "x-amzn-waf-action": "^(?:captcha|challenge)$"
             },
             "scriptSrc": [
+                "(?:token|edge\\.sdk)\\.awswaf\\.com/",
                 "captcha\\.awswaf\\.com/"
             ],
             "implies": [
@@ -5588,9 +5634,17 @@
             "cats": [
                 59
             ],
+            "dom": {
+                "[data-barba]": {
+                    "exists": ""
+                }
+            },
             "js": {
                 "barba.version": "^([\\d\\.]+)$\\;version:\\1"
             },
+            "scriptSrc": [
+                "/barba(?:\\.umd)?(?:\\.min)?\\.js(?:\\?|$)"
+            ],
             "description": "Barba.js is a small and easy-to-use javascript library that helps you creating fluid and smooth transitions between your website's pages.",
             "website": "https://barba.js.org",
             "icon": "Barba.js.png"
@@ -5721,11 +5775,22 @@
         },
         "Base44": {
             "cats": [
-                1
+                18,
+                112
             ],
+            "dom": {
+                "script#b44-consent-listener, script#b44-visitor-tracking, link[href*='media.base44.com/'], link[href*='/base44-prod/']": {
+                    "exists": ""
+                }
+            },
             "meta": {
                 "apple-mobile-web-app-title": [
                     "base44"
+                ],
+                "base44-analytics": [],
+                "base44-visitor-tracking": [],
+                "og:image": [
+                    "(?:media\\.base44\\.com/|/base44-prod/)"
                 ]
             },
             "description": "Base44 is an AI-powered, no-code platform that lets users build functional web apps from natural language prompts instead of writing code.",
@@ -7005,6 +7070,18 @@
             "website": "https://www.bolt.com/",
             "icon": "Bolt.svg"
         },
+        "Bolt.new": {
+            "cats": [
+                18,
+                112
+            ],
+            "scriptSrc": [
+                "(?:^|//)bolt\\.new/badge\\.js"
+            ],
+            "description": "Bolt.new is an AI-powered full-stack web development platform by StackBlitz for building and deploying websites in the browser.",
+            "website": "https://bolt.new",
+            "icon": "Bolt.new.png"
+        },
         "BON Loyalty": {
             "cats": [
                 84,
@@ -7286,16 +7363,21 @@
             "cats": [
                 66
             ],
+            "css": [
+                "--bs-blue:[^}]+--bs-indigo:[^}]+--bs-purple:",
+                "--bs-body-font-family:[^}]+--bs-body-font-size:",
+                "--bs-gutter-x:[^}]+--bs-gutter-y:"
+            ],
             "js": {
                 "bootstrap.Alert.VERSION": "^(.+)$\\;version:\\1",
                 "jQuery.fn.tooltip.Constructor.VERSION": "^(.+)$\\;version:\\1"
             },
             "html": [
-                "<link[^>]* href=[^>]*?bootstrap(?:[^>]*?([0-9a-fa-f]{7,40}|[\\d]+(?:.[\\d]+(?:.[\\d]+)?)?)|)[^>-]*?(?:\\.min)?\\.css\\;version:\\1",
+                "<link[^>]* href=[^>]*?bootstrap(?:[^>]*?([\\d]+\\.[\\d]+(?:\\.[\\d]+)?)|)[^>-]*?(?:\\.min)?\\.css\\;version:\\1",
                 "<style>\\s+/\\*!\\s+\\* bootstrap v(\\d\\.\\d\\.\\d)\\;version:\\1"
             ],
             "scriptSrc": [
-                "bootstrap(?:[^>]*?([0-9a-fa-f]{7,40}|[\\d]+(?:.[\\d]+(?:.[\\d]+)?)?)|)[^>]*?(?:\\.min)?\\.js\\;version:\\1"
+                "bootstrap(?:[^>]*?([\\d]+\\.[\\d]+(?:\\.[\\d]+)?)|)[^>]*?(?:\\.min)?\\.js\\;version:\\1"
             ],
             "description": "Bootstrap is a free and open-source CSS framework directed at responsive, mobile-first front-end web development. It contains CSS and JavaScript-based design templates for typography, forms, buttons, navigation, and other interface components.",
             "website": "https://getbootstrap.com",
@@ -8515,6 +8597,9 @@
                 "canva_debounceResize": "",
                 "canva_scriptExecutor": ""
             },
+            "headers": {
+                "content-security-policy": "(?:csp\\.canva\\.com/_cspreport\\?app=websites|canva-iris\\.com)"
+            },
             "description": "Canva is an online graphic design platform that allows users to create various visual content using pre-designed templates and a library of elements.",
             "website": "https://www.canva.com",
             "icon": "Canva.svg"
@@ -8548,6 +8633,20 @@
             "description": "CanvasJS charts is a data visualisation library that runs across multiple devices and browsers.",
             "website": "https://canvasjs.com",
             "icon": "canvasjs.svg"
+        },
+        "Capacitor": {
+            "cats": [
+                26
+            ],
+            "js": {
+                "Capacitor.isNativePlatform": ""
+            },
+            "scriptSrc": [
+                "/@capacitor/[a-z0-9-]+(?:@(\\d+\\.\\d+(?:\\.\\d+)?))?/\\;version:\\1"
+            ],
+            "description": "Capacitor is an open-source cross-platform native runtime for building web-based iOS, Android, and progressive web applications.",
+            "website": "https://capacitorjs.com",
+            "icon": "Capacitor.svg"
         },
         "Captch Me": {
             "cats": [
@@ -8890,6 +8989,22 @@
             "description": "Fotografie is a modern photography WordPress theme that comes with high-quality features and minimal design by Catch Themes.",
             "website": "https://catchthemes.com/themes/fotografie",
             "icon": "Catch Themes.png"
+        },
+        "Catchpoint RUM": {
+            "cats": [
+                78,
+                92
+            ],
+            "js": {
+                "RProfiler.restUrl": "3gl\\.net/(?:jp/\\d+/v(\\d+\\.\\d+(?:\\.\\d+)?))?\\;version:\\1"
+            },
+            "scriptSrc": [
+                "g\\.3gl\\.net/",
+                "g\\.3gl\\.net/jp/\\d+/v(\\d+\\.\\d+(?:\\.\\d+)?)/\\;version:\\1"
+            ],
+            "description": "Catchpoint RUM is a real user monitoring service that measures page load performance and user experience across websites.",
+            "website": "https://www.catchpoint.com/real-user-monitoring",
+            "icon": "Catchpoint.png"
         },
         "CCV Shop": {
             "cats": [
@@ -9821,11 +9936,19 @@
             "cats": [
                 69
             ],
+            "dom": {
+                "script[data-clerk-publishable-key]": {
+                    "exists": ""
+                }
+            },
             "js": {
                 "Clerk.authenticateWithMetamask": "",
                 "Clerk.openSignIn": "",
                 "Clerk.version": "([\\d\\.]+)\\;version:\\1"
             },
+            "scriptSrc": [
+                "/@clerk/clerk-js@([\\d.]+)/\\;version:\\1"
+            ],
             "description": "Clerk is a user management platform.",
             "website": "https://clerk.dev",
             "icon": "Clerk.svg"
@@ -10192,6 +10315,11 @@
                 10,
                 78
             ],
+            "dom": {
+                "script[data-cf-beacon]": {
+                    "exists": ""
+                }
+            },
             "js": {
                 "__cfBeaconCustomTag": ""
             },
@@ -10200,6 +10328,18 @@
             ],
             "description": "Cloudflare Browser Insights is a tool that measures the performance of websites from the perspective of users.",
             "website": "https://www.cloudflare.com",
+            "icon": "CloudFlare.svg"
+        },
+        "Cloudflare Pages": {
+            "cats": [
+                62,
+                88
+            ],
+            "implies": [
+                "Cloudflare"
+            ],
+            "description": "Cloudflare Pages is a serverless hosting platform built on the Cloudflare global network.",
+            "website": "https://pages.cloudflare.com",
             "icon": "CloudFlare.svg"
         },
         "Cloudflare Rocket Loader": {
@@ -10982,6 +11122,9 @@
                 "COMMERCE_TOOLS_HOST_ATT": "",
                 "COMMERCE_TOOLS_PROJECT_KEY_ATT": ""
             },
+            "headers": {
+                "content-security-policy": "(?:^|[\\s.*:/])commercetools\\.com"
+            },
             "implies": [
                 "GraphQL"
             ],
@@ -11607,7 +11750,7 @@
                 "Cookiebot.version": "^(.+)$\\;version:\\1"
             },
             "scriptSrc": [
-                "consent\\.cookiebot\\.com"
+                "consent\\.cookiebot\\.(?:com|eu)"
             ],
             "description": "Cookiebot is a cloud-driven solution that automatically controls cookies and trackers, enabling full GDPR/ePrivacy and CCPA compliance for websites.",
             "website": "https://www.cookiebot.com",
@@ -11732,6 +11875,21 @@
             "description": "Copypoison is a plagarism protection tool that protects content by replacing text with symbols that are visually similar.",
             "website": "https://copypoison.com/",
             "icon": "Copypoison.png"
+        },
+        "Coralogix RUM": {
+            "cats": [
+                78
+            ],
+            "js": {
+                "CoralogixRum": ""
+            },
+            "scriptSrc": [
+                "cdn\\.rum-ingress-coralogix\\.com/",
+                "cdn\\.rum-ingress-coralogix\\.com/coralogix/browser/([\\d.]+)/\\;version:\\1"
+            ],
+            "description": "Coralogix RUM is a real user monitoring service that captures front-end performance metrics, errors, and session traces.",
+            "website": "https://coralogix.com/platform/real-user-monitoring/",
+            "icon": "Coralogix.svg"
         },
         "core-js": {
             "cats": [
@@ -12815,12 +12973,17 @@
                 78,
                 10
             ],
+            "cookies": {
+                "_dd_s": "(?:^|&)(?:rum|logs)=[012](?:&|$)"
+            },
             "js": {
-                "DD_LOGS": "\\;confidence:1",
-                "DD_RUM": "\\;confidence:99"
+                "DD_LOGS": "",
+                "DD_RUM": ""
             },
             "scriptSrc": [
-                "www\\.datadoghq-browser-agent\\.com"
+                "datadoghq-browser-agent\\.com/",
+                "datadoghq-browser-agent\\.com/(?:[a-z0-9]+/)?v(\\d+)/datadog-(?:rum|logs)\\;version:\\1",
+                "datadoghq-browser-agent\\.com/datadog-(?:rum|logs)-v(\\d+)\\;version:\\1"
             ],
             "description": "Datadog is a SaaS-based monitoring and analytics platform for large-scale applications and infrastructure.",
             "website": "https://www.datadoghq.com",
@@ -12841,7 +13004,8 @@
                 "x-datadome-cid": ""
             },
             "scriptSrc": [
-                "^https://ct\\.datadome\\.co/[a-z]\\.js$"
+                "^https://ct\\.datadome\\.co/[a-z]\\.js$",
+                "js\\.datadome\\.co/"
             ],
             "description": "DataDome is a cybersecurity platform that specialises in bot protection and mitigation, offering advanced solutions to safeguard websites and mobile applications against malicious bot traffic, credential stuffing, scraping, and other automated threats.",
             "website": "https://datadome.co",
@@ -12995,6 +13159,19 @@
             "website": "https://debian.org",
             "cpe": "cpe:2.3:o:debian:debian_linux:*:*:*:*:*:*:*:*",
             "icon": "Debian.png"
+        },
+        "DebugBear RUM": {
+            "cats": [
+                78,
+                92
+            ],
+            "scriptSrc": [
+                "cdn\\.debugbear\\.com/",
+                "cdn\\.debugbear\\.com/rum-([\\d.]+)\\.js\\;version:\\1"
+            ],
+            "description": "DebugBear RUM is a real user monitoring service that tracks Core Web Vitals and front-end performance from real page visits.",
+            "website": "https://www.debugbear.com/real-user-monitoring",
+            "icon": "DebugBear.png"
         },
         "Decibel": {
             "cats": [
@@ -14479,8 +14656,8 @@
         },
         "Duda Vibe": {
             "cats": [
-                1,
-                51
+                18,
+                112
             ],
             "js": {
                 "dv_runtime": ""
@@ -14542,6 +14719,26 @@
             "description": "Duopana is a platform for creating online communities, blogs and managing collaborative content.",
             "website": "https://duopana.com",
             "icon": "Duopana.svg"
+        },
+        "Durable": {
+            "cats": [
+                18,
+                112
+            ],
+            "dom": {
+                "img[src*='cdn.durable.co/'], link[href*='cdn.durable.co/']": {
+                    "exists": ""
+                }
+            },
+            "headers": {
+                "content-security-policy": "cdn\\.durable\\.co"
+            },
+            "scriptSrc": [
+                "cdn\\.durable\\.co/"
+            ],
+            "description": "Durable is an AI website builder and business platform for small businesses.",
+            "website": "https://durable.co",
+            "icon": "Durable.png"
         },
         "DX": {
             "cats": [
@@ -14624,13 +14821,20 @@
             "cats": [
                 78
             ],
+            "js": {
+                "dtrum": ""
+            },
+            "headers": {
+                "server-timing": "\\bdt(?:sinfo|rpid|trid)\\b"
+            },
             "scriptSrc": [
-                "/ruxitagentjs_(?:.+)_(?:.+)\\.js"
+                "/ruxitagent(?:js)?_[^/]+\\.js",
+                "js-cdn\\.dynatrace\\.com/jstag/"
             ],
             "implies": [
                 "Dynatrace"
             ],
-            "description": "Dynatrace RUM is a AI powered, full stack, automated real user monutoring platform built by Dynatrace.",
+            "description": "Dynatrace RUM is a AI-powered, full stack, automated real user monitoring platform built by Dynatrace.",
             "website": "https://www.dynatrace.com/platform/real-user-monitoring",
             "icon": "Dynatrace.svg"
         },
@@ -15522,7 +15726,7 @@
                 "elqSiteID": ""
             },
             "scriptSrc": [
-                "elqcfg\\.js"
+                "elqcfg(?:\\.min)?\\.js"
             ],
             "description": "Eloqua is a Software-as-a-Service (SaaS) platform for marketing automation offered that aims to help B2B marketers and organisations manage marketing campaigns and sales lead generation.",
             "website": "https://eloqua.com",
@@ -15641,6 +15845,11 @@
             "cats": [
                 12
             ],
+            "dom": {
+                "meta[name$='/config/environment'][content^='%7B'], body.ember-application": {
+                    "exists": ""
+                }
+            },
             "js": {
                 "Ember": "",
                 "Ember.VERSION": "^(.+)$\\;version:\\1",
@@ -15652,6 +15861,19 @@
             "website": "https://emberjs.com",
             "cpe": "cpe:2.3:a:emberjs:ember.js:*:*:*:*:*:*:*:*",
             "icon": "Ember.js.png"
+        },
+        "Embla Carousel": {
+            "cats": [
+                59
+            ],
+            "dom": {
+                ".embla__container": {
+                    "exists": ""
+                }
+            },
+            "description": "Embla Carousel is a lightweight, dependency-free JavaScript carousel library.",
+            "website": "https://www.embla-carousel.com",
+            "icon": "Embla Carousel.png"
         },
         "emBlue": {
             "cats": [
@@ -15670,11 +15892,29 @@
         },
         "Emergent": {
             "cats": [
-                1
+                18,
+                112
             ],
+            "dom": {
+                "a#emergent-badge, link[href*='customer-assets.emergentagent.com/'], link[href*='.preview.emergentagent.com/']": {
+                    "exists": ""
+                }
+            },
+            "cookies": {
+                "__emg_sid": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
             "scriptSrc": [
+                "\\.emergentagent\\.com/",
                 "assets\\.emergent\\.sh"
             ],
+            "meta": {
+                "og:image": [
+                    "(?:customer-assets|\\.preview)\\.emergentagent\\.com/"
+                ],
+                "og:url": [
+                    "\\.preview\\.emergentagent\\.com(?:/|$)"
+                ]
+            },
             "description": "Emergent is an AI-powered, no-code platform that lets users build functional web apps from natural language prompts instead of writing code.",
             "website": "https://app.emergent.sh/",
             "icon": "Emergent.png"
@@ -16992,8 +17232,8 @@
                 "_fbq": ""
             },
             "scriptSrc": [
-                "connect\\.facebook.\\w+/signals/config/\\d+\\?v=([\\d\\.]+)\\;version:\\1",
-                "connect\\.facebook\\.\\w+/.+/fbevents\\.js"
+                "connect\\.facebook\\.\\w+/.+/fbevents\\.js",
+                "connect\\.facebook\\.\\w+/signals/config/\\d+\\?v=([\\d\\.]+)\\;version:\\1"
             ],
             "description": "Facebook pixel is an analytics tool that allows you to measure the effectiveness of your advertising.",
             "website": "https://facebook.com",
@@ -17240,7 +17480,8 @@
                 "vary": "fastly-ssl",
                 "x-fastly-origin": "",
                 "x-fastly-request-id": "",
-                "x-via-fastly:": ""
+                "x-served-by": "^cache-[a-z]{3}(?:-[a-z]{4})?\\d{4,}-[a-z]{3}(?:,|$)",
+                "x-via-fastly": ""
             },
             "description": "Fastly is a cloud computing services provider. Fastly's cloud platform provides a content delivery network, Internet security services, load balancing, and video & streaming services.",
             "website": "https://www.fastly.com",
@@ -17565,11 +17806,27 @@
             ],
             "scriptSrc": [
                 "/(?:([\\d.]+)/)?firebase(?:\\.min)?\\.js\\;version:\\1",
-                "/firebasejs/([\\d.]+)/firebase\\;version:\\1"
+                "/firebasejs/([\\d.]+)/firebase\\;version:\\1",
+                "gstatic\\.com/firebasejs/([\\d.]+)/\\;version:\\1"
             ],
             "description": "Firebase is a Google-backed application development software that enables developers to develop iOS, Android and Web apps.",
             "website": "https://firebase.google.com",
             "cpe": "cpe:2.3:a:google:firebase_cloud_messaging:*:*:*:*:*:*:*:*",
+            "icon": "Firebase.svg"
+        },
+        "Firebase Performance Monitoring": {
+            "cats": [
+                78,
+                92
+            ],
+            "scriptSrc": [
+                "gstatic\\.com/firebasejs/([\\d.]+)/firebase-performance(?:-compat)?\\.js\\;version:\\1"
+            ],
+            "implies": [
+                "Firebase"
+            ],
+            "description": "Firebase Performance Monitoring is a service that collects real user performance data for web and mobile applications.",
+            "website": "https://firebase.google.com/products/performance",
             "icon": "Firebase.svg"
         },
         "Fireblade": {
@@ -17934,16 +18191,21 @@
             "cats": [
                 66
             ],
+            "dom": {
+                "flutter-view, flt-glass-pane, meta#flutterweb-theme": {
+                    "exists": ""
+                }
+            },
             "js": {
+                "_flutter.buildConfig": "",
                 "_flutter.loader": "",
                 "_flutter_web_set_location_strategy": "",
                 "flutterCanvasKit": ""
             },
-            "meta": {
-                "id": [
-                    "^flutterweb-theme$"
-                ]
-            },
+            "scriptSrc": [
+                "(?:^|/)flutter\\.js(?:\\?|$)",
+                "(?:^|/)flutter_bootstrap\\.js(?:\\?|$)"
+            ],
             "implies": [
                 "Dart"
             ],
@@ -18888,6 +19150,9 @@
             "headers": {
                 "frontastic-request-id": ""
             },
+            "implies": [
+                "commercetools"
+            ],
             "description": "Frontastic is a Commerce Frontend Platform that unites business and development teams to build commerce sites on headless.",
             "website": "https://www.frontastic.cloud/",
             "icon": "Frontastic.png"
@@ -20067,6 +20332,7 @@
                 "SessionCamRecorder": ""
             },
             "scriptSrc": [
+                "cdn[0-9]*\\.gbqofs\\.com/",
                 "cdn\\.glassboxcdn\\.com/"
             ],
             "description": "Glassbox is an Israeli software company. It sells session-replay analytics software and services.",
@@ -20843,7 +21109,7 @@
                 31
             ],
             "headers": {
-                "via": "^1\\.1 google$"
+                "via": "(?:^|,\\s*)1\\.1 google(?:,|$)"
             },
             "implies": [
                 "Google Cloud"
@@ -21019,8 +21285,14 @@
                 41
             ],
             "dom": {
-                "[aria-labelledby='pi-google_pay'], ul[data-shopify-buttoncontainer] li": {
+                "[aria-labelledby='pi-google_pay']": {
                     "exists": ""
+                },
+                "ul[data-shopify-buttoncontainer] [data-testid='GooglePay-button']": {
+                    "exists": ""
+                },
+                "ul[data-shopify-buttoncontainer] li": {
+                    "text": "Google\\s?Pay"
                 }
             },
             "scriptSrc": [
@@ -21349,6 +21621,22 @@
             ],
             "description": "Grafana is a multi-platform open source analytics and interactive visualisation web application.",
             "website": "https://grafana.com",
+            "icon": "Grafana.svg"
+        },
+        "Grafana Faro": {
+            "cats": [
+                78
+            ],
+            "js": {
+                "GrafanaFaroWebSdk": ""
+            },
+            "scriptSrc": [
+                "faro-web-sdk@([\\d.]+)/\\;version:\\1",
+                "faro-web-sdk\\.iife(?:\\.([\\d.]+))?\\.js\\;version:\\1",
+                "grafana-faro/([\\d.]+)/faro-web-sdk\\;version:\\1"
+            ],
+            "description": "Grafana Faro is an open-source web SDK for real user monitoring that captures front-end performance metrics, logs, errors, and traces.",
+            "website": "https://grafana.com/oss/faro/",
             "icon": "Grafana.svg"
         },
         "Graffiti CMS": {
@@ -22312,6 +22600,9 @@
                 66
             ],
             "dom": {
+                "[data-headlessui-state]": {
+                    "exists": ""
+                },
                 "button": {
                     "attributes": {
                         "id": "headlessui-"
@@ -23163,9 +23454,11 @@
                 }
             },
             "js": {
-                "htmx": ""
+                "htmx": "",
+                "htmx.version": "^([\\d\\.]+)$\\;version:\\1"
             },
             "scriptSrc": [
+                "/htmx(?:\\.min)?\\.js(?:\\?|$)",
                 "/htmx\\.org@([\\d\\.]+)\\;version:\\1"
             ],
             "description": "Htmx is a JavaScript library for performing AJAX requests, triggering CSS transitions, and invoking WebSocket and server-sent events directly from HTML elements.",
@@ -23518,7 +23811,8 @@
         },
         "Hydrogen": {
             "cats": [
-                12
+                12,
+                108
             ],
             "headers": {
                 "powered-by": "^hydrogen$|shopify.+hydrogen"
@@ -24275,6 +24569,9 @@
                     "attributes": {
                         "data-page": "component.+props.+url"
                     }
+                },
+                "script[data-page][type='application/json']": {
+                    "text": "^\\s*\\{\\s*\"component\"\\s*:\\s*\"[^\"]+\"\\s*,\\s*\"props\"\\s*:\\s*\\{"
                 }
             },
             "headers": {
@@ -24525,6 +24822,7 @@
                 92
             ],
             "scriptSrc": [
+                "/instantpage(?:\\.min)?\\.js(?:\\?|$)",
                 "instant\\.page"
             ],
             "description": "Instant.Page is a JavaScript library which uses just-in-time preloading technique to make websites faster.",
@@ -29551,16 +29849,24 @@
         },
         "Lovable": {
             "cats": [
-                1
+                18,
+                112
             ],
             "dom": {
-                "link[href*='/lovable-uploads/']": {
+                "link[href*='/lovable-uploads/'], a#lovable-badge, script[src*='~flock.js'][data-proxy-url='/~api/analytics']": {
                     "exists": ""
                 }
             },
+            "scriptSrc": [
+                "/__l5e/(?:events|maps-app-check)",
+                "cdn\\.gpteng\\.co/(?:lovable|gptengineer)\\.js"
+            ],
             "meta": {
                 "author": [
                     "lovable"
+                ],
+                "og:image": [
+                    "(?:lovable\\.dev/opengraph-image|storage\\.googleapis\\.com/gpt-engineer-file-uploads/)"
                 ]
             },
             "description": "Lovable is an AI-powered, no-code platform that lets users build functional web apps from natural language prompts instead of writing code.",
@@ -29638,6 +29944,20 @@
             "website": "https://lucene.apache.org/core/",
             "cpe": "cpe:2.3:a:apache:lucene:*:*:*:*:*:*:*:*",
             "icon": "Lucene.png"
+        },
+        "Lucide": {
+            "cats": [
+                17,
+                59
+            ],
+            "dom": {
+                "svg.lucide": {
+                    "exists": ""
+                }
+            },
+            "description": "Lucide is an open-source SVG icon library maintained by the community as a fork of Feather Icons.",
+            "website": "https://lucide.dev",
+            "icon": "Lucide.svg"
         },
         "Lucky Orange": {
             "cats": [
@@ -29856,6 +30176,7 @@
                 "VarienForm": ""
             },
             "scriptSrc": [
+                "/static/version\\d+/frontend/\\;version:2",
                 "js/mage",
                 "skin/frontend/(?:default|(enterprise))\\;version:\\1?1 (enterprise):1 (community)",
                 "skin/frontend/\\;confidence:50\\;version:\\1",
@@ -30242,6 +30563,23 @@
             "website": "https://www.mantisbt.org",
             "cpe": "cpe:2.3:a:mantisbt:mantisbt:*:*:*:*:*:*:*:*",
             "icon": "MantisBT.png"
+        },
+        "Manus": {
+            "cats": [
+                18,
+                112
+            ],
+            "dom": {
+                "script#manus-runtime": {
+                    "exists": ""
+                }
+            },
+            "js": {
+                "__MANUS_HOST_DEV__": ""
+            },
+            "description": "Manus is an AI agent platform that builds and hosts web applications and websites.",
+            "website": "https://manus.im",
+            "icon": "Manus.png"
         },
         "ManyChat": {
             "cats": [
@@ -30958,7 +31296,8 @@
                 "KAMPYLE_COMMON": ""
             },
             "scriptSrc": [
-                "cf\\.kampyle\\.com/k_button\\.js"
+                "cf\\.kampyle\\.com/k_button\\.js",
+                "resources\\.digital-cloud[^.]*\\.medallia\\.(?:com|eu)/"
             ],
             "description": "Medallia (formerly Kampyle) is a complete customer feedback platform that helps digital enterprises listen, understand, and act across all digital touch-points.",
             "website": "https://www.medallia.com",
@@ -31466,6 +31805,16 @@
                 "appInsights.SeverityLevel": "",
                 "appInsightsSDK": "appInsights"
             },
+            "headers": {
+                "request-context": "appid=cid-v1:"
+            },
+            "scriptSrc": [
+                "az416426\\.vo\\.msecnd\\.net/scripts/[a-z]/ai\\.(\\d+(?:\\.\\d+)*)(?:\\.[^/]+)?\\.js\\;version:\\1",
+                "js\\.monitor\\.azure\\.com/scripts/[a-z]/ai\\.(\\d+(?:\\.\\d+)*)(?:\\.[^/]+)?\\.js\\;version:\\1"
+            ],
+            "implies": [
+                "Azure Monitor"
+            ],
             "description": "Microsoft Application Insights is a feature of Azure Monitor that provides extensible application performance management (APM) and monitoring for live web apps.",
             "website": "https://docs.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview",
             "icon": "Microsoft.svg"
@@ -32276,6 +32625,9 @@
                 "container initialization failed as it has already been initialized with a different share scope",
                 "data-webpack\\;confidence:50"
             ],
+            "scriptSrc": [
+                "/remoteentry\\.js(?:\\?|$)"
+            ],
             "implies": [
                 "Webpack"
             ],
@@ -32747,6 +33099,20 @@
             "website": "https://www.motherhost.com",
             "icon": "Motherhost.svg"
         },
+        "Motion": {
+            "cats": [
+                59
+            ],
+            "js": {
+                "MotionIsMounted": ""
+            },
+            "scriptSrc": [
+                "[/._@-](?:framer-motion|motion-dom)(?:[@.-](\\d+\\.\\d+(?:\\.\\d+)?))?\\;version:\\1"
+            ],
+            "description": "Motion (formerly Framer Motion) is an animation library for JavaScript and React web applications.",
+            "website": "https://motion.dev",
+            "icon": "Motion.svg"
+        },
         "MotoCMS": {
             "cats": [
                 1
@@ -32871,7 +33237,7 @@
                 "\\.MuiPaper-root"
             ],
             "dom": {
-                "style[data-meta='MuiPaper'], div.MuiBox-root, div.MuiPaper-root, style[data-meta='MuiButton']": {
+                "style[data-meta='MuiPaper'], div.MuiBox-root, div.MuiPaper-root, style[data-meta='MuiButton'], .MuiTypography-root, .MuiButton-root, .MuiContainer-root, .MuiAppBar-root": {
                     "exists": ""
                 }
             },
@@ -33676,6 +34042,9 @@
                 "newrelic": "",
                 "NREUM": ""
             },
+            "scriptSrc": [
+                "js-agent\\.newrelic\\.com/"
+            ],
             "description": "New Relic is a SaaS offering that focuses on performance and availability monitoring.",
             "website": "https://newrelic.com",
             "icon": "New Relic.svg"
@@ -33778,15 +34147,18 @@
             ],
             "js": {
                 "__NEXT_DATA__": "",
+                "__next_f": "",
                 "next.version": "^(.+)$\\;version:\\1"
             },
             "headers": {
                 "x-powered-by": "^next\\.js ?([0-9.]+)?\\;version:\\1"
             },
+            "scriptSrc": [
+                "/_next/static/"
+            ],
             "implies": [
                 "Node.js",
-                "React",
-                "Webpack"
+                "React"
             ],
             "description": "Next.js is a React framework for developing single page Javascript applications.",
             "website": "https://nextjs.org",
@@ -33799,6 +34171,7 @@
                 22
             ],
             "js": {
+                "__next_f": "",
                 "next.appDir": "true"
             },
             "implies": [
@@ -33808,14 +34181,29 @@
             "website": "https://nextjs.org/docs/app",
             "icon": "Next.js.svg"
         },
+        "Next.js App Router SSG": {
+            "cats": [
+                57
+            ],
+            "headers": {
+                "x-nextjs-prerender": "^1$"
+            },
+            "implies": [
+                "Next.js",
+                "Next.js App Router"
+            ],
+            "description": "Static site generation and pre-rendered routes built with the Next.js App Router.",
+            "website": "https://nextjs.org/docs/app/building-your-application/rendering/server-components#static-rendering-default",
+            "icon": "Next.js.svg"
+        },
         "Next.js Page Router SSG": {
             "cats": [
                 57
             ],
             "js": {
-                ".__NEXT_DATA__.autoExport": "true",
-                ".__NEXT_DATA__.gsp": "true",
-                ".__NEXT_DATA__.nextExport": "true"
+                "__NEXT_DATA__.autoExport": "true",
+                "__NEXT_DATA__.gsp": "true",
+                "__NEXT_DATA__.nextExport": "true"
             },
             "implies": [
                 "Next.js"
@@ -33829,8 +34217,8 @@
                 22
             ],
             "js": {
-                ".__NEXT_DATA__.gip": "true",
-                ".__NEXT_DATA__.gssp": "true"
+                "__NEXT_DATA__.gip": "true",
+                "__NEXT_DATA__.gssp": "true"
             },
             "implies": [
                 "Next.js"
@@ -34171,8 +34559,12 @@
                 13
             ],
             "js": {
+                "NOIBUJS": "",
                 "NOIBUJS_CONFIG": ""
             },
+            "scriptSrc": [
+                "cdn\\.noibu\\.com/(?:core-)?collect(?:-[a-z]+)?\\.js"
+            ],
             "description": "Noibu helps ecommerce websites detect revenue-impacting errors on their websites and provides them with the information needed to resolve them.",
             "website": "https://noibu.com",
             "icon": "noibu.svg"
@@ -34402,6 +34794,11 @@
                 22,
                 57
             ],
+            "dom": {
+                "script#__NUXT_DATA__": {
+                    "exists": ""
+                }
+            },
             "js": {
                 "$nuxt": "",
                 "useNuxtApp": ""
@@ -35264,6 +35661,18 @@
             "cpe": "cpe:2.3:a:open-xchange:app_suite:*:*:*:*:*:*:*:*",
             "icon": "openxchange.svg"
         },
+        "OpenAI Measurement Pixel": {
+            "cats": [
+                10,
+                36
+            ],
+            "scriptSrc": [
+                "(?:bzrcdn|ads)\\.openai\\.com/(?:sdk|static)/oaiq(?:\\.min)?\\.js"
+            ],
+            "description": "OpenAI Measurement Pixel is an advertising conversion and audience measurement tag provided by OpenAI.",
+            "website": "https://openai.com",
+            "icon": "OpenAI.svg"
+        },
         "OpenBSD httpd": {
             "cats": [
                 22
@@ -35435,6 +35844,19 @@
             "description": "Openpay is an innovative online and in-store payment solution enabling you to purchase now and pay later, with no interest.",
             "website": "https://www.openpay.com.au/",
             "icon": "openpay.png"
+        },
+        "OpenReplay": {
+            "cats": [
+                10,
+                78
+            ],
+            "scriptSrc": [
+                "static\\.openreplay\\.com/",
+                "static\\.openreplay\\.com/([\\d.]+)/\\;version:\\1"
+            ],
+            "description": "OpenReplay is an open-source session replay and front-end observability platform.",
+            "website": "https://openreplay.com",
+            "icon": "OpenReplay.svg"
         },
         "OpenResty": {
             "cats": [
@@ -37452,6 +37874,7 @@
                 "_pxAppId": ""
             },
             "scriptSrc": [
+                "\\.(?:px-cloud|px-cdn|px-client)\\.net/",
                 "client\\.a\\.pxi\\.pub/"
             ],
             "description": "PerimeterX is a provider of scalable, behavior-based threat protection technology for the web, cloud, and mobile.",
@@ -37571,13 +37994,10 @@
         },
         "petite-vue": {
             "cats": [
-                19
-            ],
-            "scripts": [
-                "/petite-vue@([\\d\\.]+)/\\;version:\\1"
+                12
             ],
             "scriptSrc": [
-                "/petite-vue"
+                "/petite-vue(?:@([\\d.]+))?\\;version:\\1"
             ],
             "description": "petite-vue is an alternative distribution of Vue optimised for progressive enhancement.",
             "website": "https://github.com/vuejs/petite-vue",
@@ -39103,6 +39523,7 @@
                 "posthog": ""
             },
             "scriptSrc": [
+                "(?:us|eu)(?:-assets)?\\.i\\.posthog\\.com/",
                 "app\\.posthog\\.com/"
             ],
             "description": "PostHog is the open-source, all-in-one product analytics platform.",
@@ -40743,6 +41164,7 @@
                 "quicklink": ""
             },
             "scriptSrc": [
+                "/quicklink(?:\\.umd)?(?:\\.min)?\\.js(?:\\?|$)",
                 "quicklink@([\\d.]+)/dist/quicklink.*\\.js\\;version:\\1"
             ],
             "description": "Quicklink is a JS library which aims to be a drop-in solution for sites to prefetch links based on what is in the user's viewport.",
@@ -40827,7 +41249,7 @@
                 18
             ],
             "dom": {
-                "*": {
+                "[q\\:version]": {
                     "attributes": {
                         "q:version": "^([\\d\\.]+(?:-\\d+)?)\\;version:\\1"
                     }
@@ -40876,13 +41298,27 @@
                 "--radix-tooltip-content-transform-origin"
             ],
             "dom": {
-                "a[data-radix-collection-item], button[data-radix-collection-item]": {
+                "a[data-radix-collection-item], button[data-radix-collection-item], [data-radix-popper-content-wrapper], [data-radix-scroll-area-viewport], [data-radix-focus-guard]": {
                     "exists": ""
                 }
             },
+            "implies": [
+                "React"
+            ],
             "description": "Radix UI is a React-based user interface component library that offers accessible, responsive, and customisable components for building web applications.",
             "website": "https://www.radix-ui.com",
             "icon": "Radix UI.svg"
+        },
+        "Railway": {
+            "cats": [
+                62
+            ],
+            "headers": {
+                "x-railway-edge": ""
+            },
+            "description": "Railway is a cloud infrastructure platform for deploying and scaling web applications and databases.",
+            "website": "https://railway.com",
+            "icon": "Railway.svg"
         },
         "Rain": {
             "cats": [
@@ -41267,8 +41703,14 @@
                 12
             ],
             "dom": {
+                "#root, #app": {
+                    "properties": {
+                        "__reactContainer$*": ""
+                    }
+                },
                 "body > div": {
                     "properties": {
+                        "__reactContainer$*": "",
                         "_reactRootContainer": ""
                     }
                 },
@@ -41297,6 +41739,24 @@
             "description": "React is an open-source JavaScript library for building user interfaces or UI components.",
             "website": "https://reactjs.org",
             "cpe": "cpe:2.3:a:facebook:react:*:*:*:*:*:*:*:*",
+            "icon": "React.svg"
+        },
+        "React Aria": {
+            "cats": [
+                59,
+                66,
+                68
+            ],
+            "dom": {
+                "[data-react-aria-pressable]": {
+                    "exists": ""
+                }
+            },
+            "implies": [
+                "React"
+            ],
+            "description": "React Aria is a library of accessible, unstyled UI primitives and hooks for React applications developed by Adobe.",
+            "website": "https://react-spectrum.adobe.com/react-aria/",
             "icon": "React.svg"
         },
         "React Bricks": {
@@ -41343,6 +41803,22 @@
                 "React"
             ],
             "description": "React Router provides declarative routing for React.",
+            "website": "https://reactrouter.com",
+            "icon": "React Router.svg"
+        },
+        "React Router Framework Mode": {
+            "cats": [
+                12,
+                18
+            ],
+            "js": {
+                "__reactRouterContext": ""
+            },
+            "implies": [
+                "React",
+                "React Router"
+            ],
+            "description": "React Router Framework Mode is a full-stack React framework supporting server-side rendering, static pre-rendering, and file-based routing.",
             "website": "https://reactrouter.com",
             "icon": "React Router.svg"
         },
@@ -41585,10 +42061,8 @@
                 25
             ],
             "dom": {
-                "div > div > svg.recharts-surface": {
-                    "attributes": {
-                        "class": ""
-                    }
+                ".recharts-wrapper, .recharts-responsive-container, svg.recharts-surface": {
+                    "exists": ""
                 }
             },
             "implies": [
@@ -42167,12 +42641,17 @@
         },
         "Replit": {
             "cats": [
-                47
+                18,
+                47,
+                112
             ],
             "headers": {
-                "expect-ct": "\\.repl\\.it/",
                 "replit-cluster": ""
             },
+            "scriptSrc": [
+                "^https?://i\\.replit\\.com/script\\.js",
+                "replit\\.com/public/js/replit-(?:dev-banner|badge(?:-v\\d+)?)\\.js"
+            ],
             "description": "Replit is a platform for creating and sharing software.",
             "website": "https://replit.com",
             "icon": "Replit.svg"
@@ -42188,6 +42667,18 @@
             "description": "Reputon is an customer reviews Shopify app.",
             "website": "https://reputon.com",
             "icon": "Reputon.svg"
+        },
+        "Request Metrics": {
+            "cats": [
+                78,
+                92
+            ],
+            "scriptSrc": [
+                "cdn\\.requestmetrics\\.com/agent/"
+            ],
+            "description": "Request Metrics is a real user monitoring service that tracks Core Web Vitals, page load timings, and JavaScript performance.",
+            "website": "https://requestmetrics.com",
+            "icon": "Request Metrics.svg"
         },
         "RequireJS": {
             "cats": [
@@ -42983,6 +43474,22 @@
             "website": "https://rollbar.com/",
             "icon": "Rollbar.svg"
         },
+        "Rolldown": {
+            "cats": [
+                19
+            ],
+            "dom": {
+                "link[rel='modulepreload'][href*='rolldown-runtime-']": {
+                    "exists": ""
+                }
+            },
+            "scriptSrc": [
+                "/rolldown-runtime-[a-za-z0-9_-]+\\.js"
+            ],
+            "description": "Rolldown is a Rust-based JavaScript and TypeScript module bundler designed for Rollup compatibility and Vite.",
+            "website": "https://rolldown.rs",
+            "icon": "Rolldown.svg"
+        },
         "Rosti": {
             "cats": [
                 88
@@ -43198,14 +43705,18 @@
             "website": "https://rumble.com",
             "icon": "Rumble.svg"
         },
-        "Rumvision": {
+        "RUMvision": {
             "cats": [
                 78
             ],
             "js": {
-                "rumv_config": ""
+                "rumv_config": "",
+                "rumv_running": ""
             },
-            "description": "Rumvision is a front-end performance monitoring service",
+            "scriptSrc": [
+                "d5yoctgpv4cpx\\.cloudfront\\.net/(?:rum-){0,2}[a-z0-9]{10,}/"
+            ],
+            "description": "RUMvision is a front-end performance monitoring service",
             "website": "https://www.rumvision.com/",
             "icon": "Rumvision.png"
         },
@@ -43518,7 +44029,11 @@
                 "dwAnalytics": ""
             },
             "headers": {
-                "server": "demandware ecommerce server"
+                "content-security-policy": "(?:demandware\\.net|commercecloud\\.salesforce\\.com)",
+                "server": "demandware ecommerce server",
+                "x-mobify-request-class": "",
+                "x-sf-cc-brd-action": "",
+                "x-sf-cc-siteid": ""
             },
             "scriptSrc": [
                 "/demandware\\.static/"
@@ -43777,6 +44292,11 @@
             "cats": [
                 6
             ],
+            "dom": {
+                "cx-storefront": {
+                    "exists": ""
+                }
+            },
             "cookies": {
                 "_hybris": ""
             },
@@ -44698,7 +45218,8 @@
         },
         "Sentry": {
             "cats": [
-                13
+                13,
+                78
             ],
             "js": {
                 "__SENTRY__": "",
@@ -44708,12 +45229,15 @@
                 "Sentry.SDK_VERSION": "(.+)\\;version:\\1"
             },
             "html": [
-                "<script[^>]*>\\s*raven\\.config\\('[^']*', \\{\\s+release: '([0-9\\.]+)'\\;version:\\1",
-                "<script[^>]*src=\"[^\"]*browser\\.sentry\\-cdn\\.com/([0-9.]+)/bundle(?:\\.tracing)?(?:\\.min)?\\.js\\;version:\\1"
+                "<script[^>]*>\\s*raven\\.config\\('[^']*', \\{\\s+release: '([0-9\\.]+)'\\;version:\\1"
             ],
             "scriptSrc": [
-                "browser\\.sentry\\-cdn\\.com/([0-9.]+)/bundle(?:\\.tracing)?(?:\\.min)?\\.js\\;version:\\1"
+                "browser\\.sentry-cdn\\.com/([0-9.]+)/[a-z0-9.-]+\\.js\\;version:\\1",
+                "js\\.sentry-cdn\\.com/[a-f0-9]+(?:\\.min)?\\.js"
             ],
+            "meta": {
+                "sentry-trace": []
+            },
             "description": "Sentry is an open-source platform for workflow productivity, aggregating errors from across the stack in real time.",
             "website": "https://sentry.io/",
             "icon": "Sentry.svg"
@@ -44914,8 +45438,15 @@
                 66
             ],
             "css": [
-                "--destructive-foreground"
+                "--card-foreground:[^}]+--popover-foreground:[^}]+--muted-foreground:[^}]+--accent-foreground:",
+                "--destructive-foreground",
+                "--sidebar-foreground:[^}]+--sidebar-primary-foreground:[^}]+--sidebar-accent-foreground:"
             ],
+            "dom": {
+                "[data-slot='card-header'][class*='@container/card-header'], [data-slot='sidebar-wrapper'][style*='--sidebar-width'], [data-slot='dialog-trigger'][aria-controls^='radix-'], [data-slot='popover-trigger'][aria-controls^='radix-'], [data-slot='dropdown-menu-trigger'][aria-controls^='radix-']": {
+                    "exists": ""
+                }
+            },
             "implies": [
                 "Radix UI",
                 "Tailwind CSS"
@@ -45499,8 +46030,10 @@
                 "x-shopid": "\\;confidence:50",
                 "x-shopify-stage": ""
             },
-            "scripts": [
-                "shopifytag"
+            "scriptSrc": [
+                "/cdn/shop/t/\\d+/",
+                "/cdn/wpm/",
+                "cdn\\.shopify\\.com/shopifycloud/(?:boomerang|consent-tracking-api|perf-kit|shop-js|shopify|storefront|web-pixels-manager)/"
             ],
             "meta": {
                 "shopify-checkout-api-token": [],
@@ -45531,10 +46064,13 @@
                 100
             ],
             "dom": {
-                "div#shopify-chat": {
+                "div#shopify-chat, script#shopify-chat-app-embed-data, script#shopify-chat-page-data": {
                     "exists": ""
                 }
             },
+            "scriptSrc": [
+                "cdn\\.shopify\\.com/storefront/web-components/chat\\.js"
+            ],
             "implies": [
                 "Shopify"
             ],
@@ -47025,6 +47561,15 @@
             "cats": [
                 59
             ],
+            "dom": {
+                "link[href*='slick-theme.css'], link[href*='slick.css']": {
+                    "exists": ""
+                }
+            },
+            "js": {
+                "$.fn.slick": "",
+                "jQuery.fn.slick": ""
+            },
             "html": [
                 "<link [^>]+(?:/([\\d.]+)/)?slick-theme\\.css\\;version:\\1"
             ],
@@ -47602,11 +48147,11 @@
                 "Snowplow": ""
             },
             "scriptSrc": [
+                "(?:^|/)sp\\.js\\;confidence:50",
                 "cdn\\.jsdelivr\\.net/gh/snowplow/sp-js-assets@(?:.+)/sp\\.js",
                 "cdn\\.jsdelivr\\.net/npm/@snowplow/javascript-tracker@(?:.+)/dist/sp\\.js",
                 "cdnjs\\.cloudflare\\.com/ajax/libs/snowplow/(?:.+)/sp.*\\.js",
                 "d1fc8wv8zag5ca\\.cloudfront\\.net/.+/sp\\.js",
-                "sp\\.js\\;confidence:50",
                 "unpkg.com/@snowplow/javascript-tracker@(?:.+)/dist/sp.*\\.js"
             ],
             "description": "Snowplow is an open-source behavioral data management platform for businesses.",
@@ -47747,6 +48292,8 @@
                 12
             ],
             "js": {
+                "_$HY.completed": "",
+                "_$HY.events": "",
                 "Solid$$": ""
             },
             "description": "SolidJS is a purely reactive library. It was designed from the ground up with a reactive core. It's influenced by reactive principles developed by previous libraries.",
@@ -47910,6 +48457,23 @@
             "description": "SonarQube is an open-source platform for the continuous inspection of code quality to perform automatic reviews with static analysis of code to detect bugs, code smells, and security vulnerabilities on 20+ programming languages.",
             "website": "https://www.sonarqube.org/",
             "icon": "sonar.png"
+        },
+        "Sonner": {
+            "cats": [
+                59,
+                66
+            ],
+            "dom": {
+                "[data-sonner-toaster]": {
+                    "exists": ""
+                }
+            },
+            "implies": [
+                "React"
+            ],
+            "description": "Sonner is an opinionated toast notification component library for React.",
+            "website": "https://sonner.emilkowal.ski",
+            "icon": "Sonner.png"
         },
         "Sonobi": {
             "cats": [
@@ -48176,6 +48740,9 @@
             "js": {
                 "speedKit": ""
             },
+            "headers": {
+                "baqend-tags": ""
+            },
             "description": "Speed Kit develops a performance add-on that uses caching algorithms to minimize loading times of ecommerce websites.",
             "website": "https://www.speedkit.com",
             "icon": "Speed Kit.svg"
@@ -48315,6 +48882,11 @@
             "cats": [
                 59
             ],
+            "dom": {
+                ".splide__track": {
+                    "exists": ""
+                }
+            },
             "js": {
                 "Splide.name": "i",
                 "Splide.STATES": ""
@@ -48389,10 +48961,12 @@
             ],
             "js": {
                 "PLUMBR._core.selfURL": "browser\\.plumbr\\.io/pa(?:-early)?\\.js",
-                "PLUMBR._core.version": "^([\\d\\.]+).+$\\;version:\\1"
+                "PLUMBR._core.version": "^([\\d\\.]+).+$\\;version:\\1",
+                "SplunkRum": ""
             },
             "scriptSrc": [
-                "browser\\.plumbr\\.io/pa(?:-early)?\\.js"
+                "browser\\.plumbr\\.io/pa(?:-early)?\\.js",
+                "cdn\\.signalfx\\.com/o11y-gdi-rum/(?:v([\\d.]+)|latest)/splunk-otel-web(?:-[a-z-]+)?\\.js\\;version:\\1"
             ],
             "description": "Splunk RUM is a real-time, front-end user monitoring and troubleshooting.",
             "website": "https://www.splunk.com/en_us/observability/real-user-monitoring.html",
@@ -49848,10 +50422,21 @@
             "cats": [
                 47
             ],
+            "dom": {
+                "img[src*='.supabase.co/storage/'], link[href*='.supabase.co/'], source[srcset*='.supabase.co/storage/']": {
+                    "exists": ""
+                }
+            },
             "js": {
                 "__NUXT__.config.public.supabase": "",
                 "__NUXT__.config.public.SUPABASE_URL": ""
             },
+            "headers": {
+                "content-security-policy": "\\.supabase\\.co"
+            },
+            "scriptSrc": [
+                "\\.supabase\\.co/"
+            ],
             "implies": [
                 "PostgreSQL"
             ],
@@ -50039,7 +50624,8 @@
         },
         "SvelteKit": {
             "cats": [
-                66
+                12,
+                18
             ],
             "dom": {
                 "#svelte-announcer": {
@@ -50052,6 +50638,12 @@
                     }
                 }
             },
+            "headers": {
+                "x-sveltekit-page": ""
+            },
+            "scriptSrc": [
+                "/_app/immutable/"
+            ],
             "meta": {
                 "generator": [
                     "sveltekit"
@@ -50257,6 +50849,23 @@
             "description": "Swiper is a JavaScript library that creates modern touch sliders with hardware-accelerated transitions.",
             "website": "https://swiperjs.com",
             "icon": "Swiper.svg"
+        },
+        "Swup": {
+            "cats": [
+                59
+            ],
+            "dom": {
+                "html.swup-enabled": {
+                    "exists": ""
+                }
+            },
+            "scriptSrc": [
+                "/swup(?:\\.umd)?(?:\\.min)?\\.js(?:\\?|$)",
+                "/swup@([\\d.]+)/\\;version:\\1"
+            ],
+            "description": "Swup is a lightweight page transition library for server-rendered websites.",
+            "website": "https://swup.js.org",
+            "icon": "Swup.png"
         },
         "Swym Wishlist Plus": {
             "cats": [
@@ -50749,7 +51358,8 @@
                 66
             ],
             "css": [
-                "--tw-(?:rotate|translate|space-x|text-opacity|border-opacity)"
+                "--tw-(?:rotate|translate|space-x|text-opacity|border-opacity)",
+                "@property\\s+--tw-"
             ],
             "dom": {
                 "link[rel='stylesheet'][href*='tailwind']": {
@@ -50762,6 +51372,7 @@
                 "tailwind": ""
             },
             "scriptSrc": [
+                "@tailwindcss/browser",
                 "\\.tailwindcss(?:tailwind-config-cdn)?\\.(?:com|js)"
             ],
             "description": "Tailwind is a utility-first CSS framework.",
@@ -50889,12 +51500,29 @@
             "website": "https://tanglednetwork.com",
             "icon": "atws.png"
         },
+        "TanStack Router": {
+            "cats": [
+                12
+            ],
+            "js": {
+                "__TSR_ROUTER__": ""
+            },
+            "description": "TanStack Router is a type-safe client-side and full-stack router for React and Solid applications.",
+            "website": "https://tanstack.com/router",
+            "icon": "TanStack.svg"
+        },
         "TanStack Start": {
             "cats": [
                 12,
                 18
             ],
+            "dom": {
+                "script[data-tsr-stream-part]": {
+                    "exists": ""
+                }
+            },
             "js": {
+                "$_TSR": "",
                 "__TSS_START_OPTIONS__": ""
             },
             "description": "TanStack Start takes TanStack Router's typed route tree, URL state, loaders, and prefetching, then adds the server pieces: full-document SSR, streaming, server functions, server routes, and build output for the runtime you choose.",
@@ -52381,6 +53009,9 @@
             "js": {
                 "TiktokAnalyticsObject": ""
             },
+            "scriptSrc": [
+                "analytics\\.tiktok\\.com/i18n/pixel/"
+            ],
             "website": "https://ads.tiktok.com",
             "icon": "TikTok.svg"
         },
@@ -53309,6 +53940,11 @@
             "cats": [
                 92
             ],
+            "dom": {
+                "turbo-frame, [data-turbo-track], meta[name='turbo-visit-control'], meta[name='turbo-cache-control']": {
+                    "exists": ""
+                }
+            },
             "js": {
                 "Turbo": ""
             },
@@ -53320,11 +53956,16 @@
             "cats": [
                 92
             ],
+            "dom": {
+                "[data-turbolinks-track]": {
+                    "exists": ""
+                }
+            },
             "js": {
                 "Turbolinks": ""
             },
             "scriptSrc": [
-                "turolinks\\.js"
+                "turbolinks(?:\\.min)?\\.js"
             ],
             "description": "Turbolinks is a Rails feature, available as a gem and enabled by default in new Rails apps. It is intended to speed up navigating between pages of your application.",
             "website": "https://github.com/turbolinks/turbolinks"
@@ -54458,6 +55099,22 @@
             "website": "https://unpkg.com",
             "icon": "Unpkg.png"
         },
+        "Unpoly": {
+            "cats": [
+                59
+            ],
+            "js": {
+                "up.fragment.config": "",
+                "up.protocol.config": ""
+            },
+            "scriptSrc": [
+                "/unpoly(?:-bootstrap\\d+)?(?:\\.min)?\\.js(?:\\?|$)",
+                "/unpoly@(\\d+\\.\\d+(?:\\.\\d+)?)/\\;version:\\1"
+            ],
+            "description": "Unpoly is an unobtrusive JavaScript framework for server-rendered web applications that updates page fragments without full reloads.",
+            "website": "https://unpoly.com",
+            "icon": "Unpoly.png"
+        },
         "Unruly": {
             "cats": [
                 36
@@ -55320,23 +55977,39 @@
         },
         "Vercel Speed Insights": {
             "cats": [
-                10
+                10,
+                78
             ],
             "dom": {
-                "script[data-sdkn='@vercel/speed-insights/next']": {
+                "script[data-sdkn^='@vercel/speed-insights']": {
                     "attributes": {
                         "data-sdkv": "^(.+)$\\;version:\\1"
                     }
                 }
             },
-            "js": {
-                "si": ""
-            },
             "scriptSrc": [
-                "/_vercel/speed-insights/script\\.js"
+                "/_vercel/speed-insights/script\\.js",
+                "va\\.vercel-scripts\\.com/v1/speed-insights/script(?:\\.debug)?\\.js"
             ],
             "description": "Vercel Speed Insights provides you with a detailed view of your website's performance metrics, based on Core Web Vitals.",
             "website": "https://vercel.com/docs/speed-insights",
+            "icon": "vercel.svg"
+        },
+        "Vercel v0": {
+            "cats": [
+                18,
+                112
+            ],
+            "meta": {
+                "generator": [
+                    "^v0\\.(?:app|dev)$"
+                ]
+            },
+            "implies": [
+                "Next.js"
+            ],
+            "description": "Vercel v0 is an AI-powered generative UI and web application builder developed by Vercel.",
+            "website": "https://v0.app",
             "icon": "vercel.svg"
         },
         "Verifone 2Checkout": {
@@ -55918,13 +56591,17 @@
                 19
             ],
             "dom": {
-                "script#vite-legacy-polyfill, script#vite-legacy-entry": {
+                "script#vite-legacy-polyfill, script#vite-legacy-entry, link[rel='modulepreload'][href*='/__vite'], link[rel='modulepreload'][href*='/vite-plugin-']": {
                     "exists": ""
                 }
             },
             "js": {
                 "__vite_is_modern_browser": ""
             },
+            "scriptSrc": [
+                "/__vite",
+                "/vite-plugin-"
+            ],
             "description": "Vite is a rapid development tool for modern web projects.",
             "website": "https://vitejs.dev",
             "icon": "vite.svg"
@@ -56131,7 +56808,7 @@
                 6
             ],
             "dom": {
-                "link[href*='.vteximg.com.br'], source[srcset*='.vteximg.com.br']": {
+                "link[href*='.vteximg.com.br'], source[srcset*='.vteximg.com.br'], img[src*='.vtexassets.com/'], link[href*='.vtexassets.com/'], source[srcset*='.vtexassets.com/']": {
                     "exists": ""
                 }
             },
@@ -56148,6 +56825,9 @@
                 "powered": "vtex",
                 "server": "^vtex io$"
             },
+            "scriptSrc": [
+                "\\.vtexassets\\.com/"
+            ],
             "description": "VTEX is an ecommerce software that manages multiple online stores.",
             "website": "https://vtex.com/",
             "icon": "VTEX.svg"
@@ -56209,7 +56889,7 @@
                 "\\.vue-notification-group"
             ],
             "dom": {
-                ".vue-app": {
+                ".vue-app, [data-v-app]": {
                     "exists": ""
                 }
             },
@@ -56225,8 +56905,9 @@
                 "<[^>]+\\sdata-v(?:ue)?-"
             ],
             "scriptSrc": [
-                "(?:/([\\d.]+))?/vue(?:\\.min)?\\.js\\;version:\\1",
-                "vue[.-]([\\d.]*\\d)[^/]*\\.js\\;version:\\1"
+                "(?:/(\\d+\\.\\d+(?:\\.\\d+)?))?/vue(?:\\.(?:global|runtime|esm-browser)(?:\\.prod)?)?(?:\\.min)?\\.js\\;version:\\1",
+                "/vue@(\\d+\\.\\d+(?:\\.\\d+)?)(?:/|\\?|$)\\;version:\\1",
+                "vue[.-](\\d+\\.\\d+(?:\\.\\d+)?)[^/]*\\.js\\;version:\\1"
             ],
             "description": "Vue.js is an open-source model\u2013view\u2013viewmodel JavaScript framework for building user interfaces and single-page applications.",
             "website": "https://vuejs.org",
@@ -56780,10 +57461,8 @@
             "js": {
                 "webVitals": ""
             },
-            "scripts": [
-                "(8999999999999[\\s\\s]+1e12[\\s\\s]+(largest-contentful-paint|first-input|layout-shift)|(largest-contentful-paint|first-input|layout-shift)[\\s\\s]+8999999999999[\\s\\s]+1e12)"
-            ],
             "scriptSrc": [
+                "/web-vitals(?:-(\\d+\\.\\d+(?:\\.\\d+)?))?(?:[-.](?:with-)?attribution|\\.(?:iife|umd|esm|es5|min)|\\.[a-f0-9]{8,20}){0,4}\\.js(?:\\?|$)\\;version:\\1",
                 "web-vitals@([\\d.]+)/dist/web-vitals.*\\.js\\;version:\\1"
             ],
             "description": "The web-vitals JavaScript is a tiny, modular library for measuring all the web vitals metrics on real users.",
@@ -57154,7 +57833,7 @@
                 19
             ],
             "js": {
-                "webpackChunk": "",
+                "webpackChunk*": "",
                 "webpackJsonp": ""
             },
             "description": "Webpack is an open-source JavaScript module bundler.",
@@ -58212,6 +58891,22 @@
             ],
             "description": "WordPress Default is a default WordPress theme.",
             "website": "https://wordpress.org/themes/default",
+            "icon": "WordPress.svg"
+        },
+        "WordPress Interactivity API": {
+            "cats": [
+                59
+            ],
+            "dom": {
+                "[data-wp-interactive]": {
+                    "exists": ""
+                }
+            },
+            "implies": [
+                "WordPress"
+            ],
+            "description": "WordPress Interactivity API is a declarative front-end framework built into WordPress for adding reactive behaviour to blocks.",
+            "website": "https://developer.wordpress.org/block-editor/reference-guides/interactivity-api/",
             "icon": "WordPress.svg"
         },
         "WordPress Multisite": {

@@ -880,6 +880,7 @@
         "priority": 9
     },
     "112": {
+        "description": "Platforms that use AI to build websites and web applications from natural language prompts",
         "groups": [
             5,
             9

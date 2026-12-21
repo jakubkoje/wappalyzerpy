@@ -31,29 +31,29 @@
     "sources": {
         "enthec": {
             "counts": {
-                "technologies": 7728,
+                "technologies": 7744,
                 "categories": 109,
                 "technology_files": 27
             },
             "repo": "enthec/webappanalyzer",
             "ref": "main",
-            "commit": "64231c071c49ece0314dfe2de86eea20befd00c2",
-            "fetched_at_utc": "2026-12-14T20:25:16Z"
+            "commit": "42d262ea9f42578ee7288e912ab88ae8114ca791",
+            "fetched_at_utc": "2026-12-21T11:30:41Z"
         },
         "httparchive": {
             "counts": {
-                "technologies": 4020,
-                "categories": 108,
+                "technologies": 4047,
+                "categories": 109,
                 "technology_files": 27
             },
             "repo": "HTTPArchive/wappalyzer",
             "ref": "main",
-            "commit": "ebfce9237a5d92cf00313953a919cd9ee0646fd5",
-            "fetched_at_utc": "2026-12-14T20:25:16Z"
+            "commit": "a30c547f49244f532d8b8ff7fd7d9c1ad14014dd",
+            "fetched_at_utc": "2026-12-21T11:30:41Z"
         },
         "merged": {
             "counts": {
-                "technologies": 7752,
+                "technologies": 7791,
                 "categories": 109,
                 "technology_files": 27
             },
@@ -61,23 +61,23 @@
                 "enthec",
                 "httparchive"
             ],
-            "fetched_at_utc": "2026-12-14T20:25:16Z"
+            "fetched_at_utc": "2026-12-21T11:30:41Z"
         }
     },
     "comparison": {
         "technologies": {
-            "shared": 3996,
-            "only_enthec": 3732,
-            "only_httparchive": 24,
-            "identical_shared": 2479,
-            "different_shared": 1517
+            "shared": 4000,
+            "only_enthec": 3744,
+            "only_httparchive": 47,
+            "identical_shared": 2429,
+            "different_shared": 1571
         },
         "categories": {
-            "shared": 108,
-            "only_enthec": 1,
+            "shared": 109,
+            "only_enthec": 0,
             "only_httparchive": 0,
             "identical_shared": 0,
-            "different_shared": 108
+            "different_shared": 109
         }
     }
 }
